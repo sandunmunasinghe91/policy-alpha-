@@ -1,0 +1,2565 @@
+{
+    "description": "All Documents",
+    "count": 10000,
+    "total_pages": 50,
+    "next_page_url": "https://www.federalregister.gov/api/v1/documents?format=json&page=2&per_page=100",
+    "results": [
+        {
+            "title": "In the Matter of Metro Cardiovascular Diagnostics Order Imposing Civil Monetary Penalty",
+            "type": "Notice",
+            "abstract": "The U.S. Nuclear Regulatory Commission (NRC) issued an Order Imposing Civil Monetary Penalty (Order) to Metro Cardiovascular Diagnostics. This Order was issued because the licensee was previously issued a Notice of Violation and Proposed Imposition of Civil Penalty (Notice) in the amount of $36,000 on July 28, 2025. The licensee failed to respond to the Notice or pay the civil penalty. Despite multiple attempts by the NRC to contact the licensee, no response was received; therefore, the NRC is imposing the civil penalty through this Order. The NRC staff has determined that the violations occurred as described in the Notice and that the $36,000 civil penalty proposed for the violations is appropriate and will be imposed. This Order is effective upon issuance.",
+            "document_number": "2026-06168",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06168/in-the-matter-of-metro-cardiovascular-diagnostics-order-imposing-civil-monetary-penalty",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06168.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06168.pdf?1774874714",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "NUCLEAR REGULATORY COMMISSION",
+                    "name": "Nuclear Regulatory Commission",
+                    "id": 383,
+                    "url": "https://www.federalregister.gov/agencies/nuclear-regulatory-commission",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/383",
+                    "parent_id": null,
+                    "slug": "nuclear-regulatory-commission"
+                }
+            ],
+            "excerpts": "The U.S. Nuclear Regulatory Commission (NRC) issued an Order Imposing Civil Monetary Penalty (Order) to Metro Cardiovascular Diagnostics. This Order was issued because the licensee was previously issued a Notice of Violation and Proposed Imposition of..."
+        },
+        {
+            "title": "NorthStar Vallecitos, LLC; Vallecitos Nuclear Center; Exemption",
+            "type": "Notice",
+            "abstract": "The U.S. Nuclear Regulatory Commission (NRC) is issuing an exemption to NorthStar Vallecitos, LLC (NSV), for Vallecitos Nuclear Center (VNC), from the requirement to investigate and report to the NRC when NSV does not receive notification of a receipt of a shipment, or part of a shipment, of low level radioactive waste within 20 days after transfer from the VNC. NSV requested that the time period for it to receive acknowledgement that the shipment has been received by the intended recipient be extended from 20 to 45 days to avoid an excessive administrative burden as operational experience indicates that shipments may take more than 20 days to reach their destination",
+            "document_number": "2026-06174",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06174/northstar-vallecitos-llc-vallecitos-nuclear-center-exemption",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06174.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06174.pdf?1774874714",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "NUCLEAR REGULATORY COMMISSION",
+                    "name": "Nuclear Regulatory Commission",
+                    "id": 383,
+                    "url": "https://www.federalregister.gov/agencies/nuclear-regulatory-commission",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/383",
+                    "parent_id": null,
+                    "slug": "nuclear-regulatory-commission"
+                }
+            ],
+            "excerpts": "The U.S. Nuclear Regulatory Commission (NRC) is issuing an exemption to NorthStar Vallecitos, LLC (NSV), for Vallecitos Nuclear Center (VNC), from the requirement to investigate and report to the NRC when NSV does not receive notification of a receipt..."
+        },
+        {
+            "title": "Commission Information Collection Activities (FERC-1005); Comment Request; Extension",
+            "type": "Notice",
+            "abstract": "In compliance with the requirements of the Paperwork Reduction Act of 1995, 44 U.S.C. 3506(c)(2)(A), the Federal Energy Regulatory Commission (Commission or FERC) is soliciting public comment on the currently approved information collection, FERC-1005: Credit Related Information Sharing Between RTOs/ISOs. There are no proposed changes to the information sharing requirement, but the Commission is removing a one-time information collection that has been completed.",
+            "document_number": "2026-06202",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06202/commission-information-collection-activities-ferc-1005-comment-request-extension",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06202.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06202.pdf?1774874717",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "DEPARTMENT OF ENERGY",
+                    "name": "Energy Department",
+                    "id": 136,
+                    "url": "https://www.federalregister.gov/agencies/energy-department",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/136",
+                    "parent_id": null,
+                    "slug": "energy-department"
+                },
+                {
+                    "raw_name": "Federal Energy Regulatory Commission",
+                    "name": "Federal Energy Regulatory Commission",
+                    "id": 167,
+                    "url": "https://www.federalregister.gov/agencies/federal-energy-regulatory-commission",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/167",
+                    "parent_id": 136,
+                    "slug": "federal-energy-regulatory-commission"
+                }
+            ],
+            "excerpts": "In compliance with the requirements of the Paperwork Reduction Act of 1995, 44 U.S.C. 3506(c)(2)(A), the Federal Energy Regulatory Commission (Commission or FERC) is soliciting public comment on the currently approved information collection, FERC-1005:..."
+        },
+        {
+            "title": "Information Collection Being Reviewed by the Federal Communications Commission",
+            "type": "Notice",
+            "abstract": "As part of its continuing effort to reduce paperwork burdens, and as required by the Paperwork Reduction Act (PRA), the Federal Communications Commission (FCC or Commission) invites the general public and other Federal agencies to take this opportunity to comment on the following information collections. Comments are requested concerning: whether the proposed collection of information is necessary for the proper performance of the functions of the Commission, including whether the information shall have practical utility; the accuracy of the Commission's burden estimate; ways to enhance the quality, utility, and clarity of the information collected; ways to minimize the burden of the collection of information on the respondents, including the use of automated collection techniques or other forms of information technology; and ways to further reduce the information collection burden on small business concerns with fewer than 25 employees.",
+            "document_number": "2026-06224",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06224/information-collection-being-reviewed-by-the-federal-communications-commission",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06224.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06224.pdf?1774874719",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "FEDERAL COMMUNICATIONS COMMISSION",
+                    "name": "Federal Communications Commission",
+                    "id": 161,
+                    "url": "https://www.federalregister.gov/agencies/federal-communications-commission",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/161",
+                    "parent_id": null,
+                    "slug": "federal-communications-commission"
+                }
+            ],
+            "excerpts": "As part of its continuing effort to reduce paperwork burdens, and as required by the Paperwork Reduction Act (PRA), the Federal Communications Commission (FCC or Commission) invites the general public and other Federal agencies to take this opportunity..."
+        },
+        {
+            "title": "International Isotopes, Inc.; Green Salt Products, LLC; Direct License Transfer Application",
+            "type": "Notice",
+            "abstract": "The U.S. Nuclear Regulatory Commission (NRC) has granted a request by International Isotopes Inc., on behalf of International Isotopes Fluorine Products and Green Salt Products, LLC, to withdraw its request for NRC consent to the direct transfer of control of source material license number 1011 (SUB-1011). The application concerned a proposed depleted uranium deconversion and fluorine processing venture for a site near Hobbs/Lea County, New Mexico.",
+            "document_number": "2026-06138",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06138/international-isotopes-inc-green-salt-products-llc-direct-license-transfer-application",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06138.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06138.pdf?1774874709",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "NUCLEAR REGULATORY COMMISSION",
+                    "name": "Nuclear Regulatory Commission",
+                    "id": 383,
+                    "url": "https://www.federalregister.gov/agencies/nuclear-regulatory-commission",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/383",
+                    "parent_id": null,
+                    "slug": "nuclear-regulatory-commission"
+                }
+            ],
+            "excerpts": "The U.S. Nuclear Regulatory Commission (NRC) has granted a request by International Isotopes Inc., on behalf of International Isotopes Fluorine Products and Green Salt Products, LLC, to withdraw its request for NRC consent to the direct transfer of..."
+        },
+        {
+            "title": "Agency Information Collection Activities; Submission to the Office of Management and Budget for Review and Approval; Comment Request; Disability Accommodations Reimbursement Request Form",
+            "type": "Notice",
+            "abstract": "The Corporation for National and Community Service, operating as AmeriCorps, has submitted a public information collection request (ICR) entitled Disability Accommodations Reimbursement Request Form for review and approval in accordance with the Paperwork Reduction Act.",
+            "document_number": "2026-06135",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06135/agency-information-collection-activities-submission-to-the-office-of-management-and-budget-for",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06135.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06135.pdf?1774874708",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "CORPORATION FOR NATIONAL AND COMMUNITY SERVICE",
+                    "name": "Corporation for National and Community Service",
+                    "id": 91,
+                    "url": "https://www.federalregister.gov/agencies/corporation-for-national-and-community-service",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/91",
+                    "parent_id": null,
+                    "slug": "corporation-for-national-and-community-service"
+                }
+            ],
+            "excerpts": "The Corporation for National and Community Service, operating as AmeriCorps, has submitted a public information collection request (ICR) entitled Disability Accommodations Reimbursement Request Form for review and approval in accordance with the..."
+        },
+        {
+            "title": "Submission for OMB Review; Comment Request",
+            "type": "Notice",
+            "abstract": null,
+            "document_number": "2026-06144",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06144/submission-for-omb-review-comment-request",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06144.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06144.pdf?1774874710",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "DEPARTMENT OF AGRICULTURE",
+                    "name": "Agriculture Department",
+                    "id": 12,
+                    "url": "https://www.federalregister.gov/agencies/agriculture-department",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/12",
+                    "parent_id": null,
+                    "slug": "agriculture-department"
+                }
+            ],
+            "excerpts": null
+        },
+        {
+            "title": "Submission for OMB Review; Comment Request",
+            "type": "Notice",
+            "abstract": "The DoD has submitted to OMB for clearance the following proposal for collection of information under the provisions of the Paperwork Reduction Act.",
+            "document_number": "2026-06213",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06213/submission-for-omb-review-comment-request",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06213.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06213.pdf?1774874718",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "DEPARTMENT OF DEFENSE",
+                    "name": "Defense Department",
+                    "id": 103,
+                    "url": "https://www.federalregister.gov/agencies/defense-department",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/103",
+                    "parent_id": null,
+                    "slug": "defense-department"
+                },
+                {
+                    "raw_name": "Office of the Secretary"
+                }
+            ],
+            "excerpts": "The DoD has submitted to OMB for clearance the following proposal for collection of information under the provisions of the Paperwork Reduction Act."
+        },
+        {
+            "title": "Sunshine Act Meetings",
+            "type": "Notice",
+            "abstract": null,
+            "document_number": "2026-06171",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06171/sunshine-act-meetings",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06171.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06171.pdf?1774624515",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "NATIONAL SCIENCE FOUNDATION",
+                    "name": "National Science Foundation",
+                    "id": 366,
+                    "url": "https://www.federalregister.gov/agencies/national-science-foundation",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/366",
+                    "parent_id": null,
+                    "slug": "national-science-foundation"
+                }
+            ],
+            "excerpts": null
+        },
+        {
+            "title": "Implementing the Freedom of Information Act and Privacy Act",
+            "type": "Proposed Rule",
+            "abstract": "The Office of the National Cyber Director (ONCD) is issuing its first Freedom of Information Act (FOIA) and Privacy Act regulations. These regulations reflect ONCD's process for responding to requests for information and affirm its commitment to provide the fullest possible disclosure of records to the public.",
+            "document_number": "2026-06195",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06195/implementing-the-freedom-of-information-act-and-privacy-act",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06195.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06195.pdf?1774874716",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "Office of the National Cyber Director",
+                    "name": "Office of the National Cyber Director",
+                    "id": 613,
+                    "url": "https://www.federalregister.gov/agencies/office-of-the-national-cyber-director",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/613",
+                    "parent_id": 538,
+                    "slug": "office-of-the-national-cyber-director"
+                }
+            ],
+            "excerpts": "The Office of the National Cyber Director (ONCD) is issuing its first Freedom of Information Act (FOIA) and Privacy Act regulations. These regulations reflect ONCD's process for responding to requests for information and affirm its commitment to..."
+        },
+        {
+            "title": "Self-Regulatory Organizations; NYSE American LLC; Notice of Filing and Immediate Effectiveness of a Proposed Rule Change To Modify the NYSE American Options Fee Schedule Regarding Certain Fees and Rebates Applicable to Non-Customers and Floor Brokers",
+            "type": "Notice",
+            "abstract": null,
+            "document_number": "2026-06156",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06156/self-regulatory-organizations-nyse-american-llc-notice-of-filing-and-immediate-effectiveness-of-a",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06156.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06156.pdf?1774874712",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "SECURITIES AND EXCHANGE COMMISSION",
+                    "name": "Securities and Exchange Commission",
+                    "id": 466,
+                    "url": "https://www.federalregister.gov/agencies/securities-and-exchange-commission",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/466",
+                    "parent_id": null,
+                    "slug": "securities-and-exchange-commission"
+                }
+            ],
+            "excerpts": null
+        },
+        {
+            "title": "Agency Information Collection Activities: Comment Request",
+            "type": "Notice",
+            "abstract": null,
+            "document_number": "2026-06182",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06182/agency-information-collection-activities-comment-request",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06182.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06182.pdf?1774874715",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "Social Security Administration",
+                    "name": "Social Security Administration",
+                    "id": 470,
+                    "url": "https://www.federalregister.gov/agencies/social-security-administration",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/470",
+                    "parent_id": null,
+                    "slug": "social-security-administration"
+                }
+            ],
+            "excerpts": null
+        },
+        {
+            "title": "Self-Regulatory Organizations; Cboe Exchange, Inc.; Notice of Filing and Immediate Effectiveness of a Proposed Rule Change To Apply Its Wide Market Protection Mechanism on a Trading Session-By-Trading Session Basis",
+            "type": "Notice",
+            "abstract": null,
+            "document_number": "2026-06154",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06154/self-regulatory-organizations-cboe-exchange-inc-notice-of-filing-and-immediate-effectiveness-of-a",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06154.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06154.pdf?1774874712",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "SECURITIES AND EXCHANGE COMMISSION",
+                    "name": "Securities and Exchange Commission",
+                    "id": 466,
+                    "url": "https://www.federalregister.gov/agencies/securities-and-exchange-commission",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/466",
+                    "parent_id": null,
+                    "slug": "securities-and-exchange-commission"
+                }
+            ],
+            "excerpts": null
+        },
+        {
+            "title": "Advancing the Use of Digital Health Technologies in Clinical Investigations for Drugs and Biological Products; Request for Information and Comments",
+            "type": "Notice",
+            "abstract": "Digital health technologies (DHTs) used for remote data acquisition are playing a growing role in health care and offer important opportunities in clinical research. As outlined in the sixth reauthorization of the Prescription Drug User Fee Act (PDUFA VII) included as part of the FDA User Fee Reauthorization Act of 2022, the Center for Drug Evaluation and Research (CDER) and the Center for Biologics Evaluation and Research (CBER) have committed to supporting the use of DHTs in drug and biological product development. To inform potential FDA activities in this area, CDER and CBER are requesting information to better understand the opportunities and challenges sponsors and other interested parties face in making innovative use of DHTs in clinical investigations of drugs and biological products.",
+            "document_number": "2026-06184",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06184/advancing-the-use-of-digital-health-technologies-in-clinical-investigations-for-drugs-and-biological",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06184.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06184.pdf?1774874715",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "DEPARTMENT OF HEALTH AND HUMAN SERVICES",
+                    "name": "Health and Human Services Department",
+                    "id": 221,
+                    "url": "https://www.federalregister.gov/agencies/health-and-human-services-department",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/221",
+                    "parent_id": null,
+                    "slug": "health-and-human-services-department"
+                },
+                {
+                    "raw_name": "Food and Drug Administration",
+                    "name": "Food and Drug Administration",
+                    "id": 199,
+                    "url": "https://www.federalregister.gov/agencies/food-and-drug-administration",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/199",
+                    "parent_id": 221,
+                    "slug": "food-and-drug-administration"
+                }
+            ],
+            "excerpts": "Digital health technologies (DHTs) used for remote data acquisition are playing a growing role in health care and offer important opportunities in clinical research. As outlined in the sixth reauthorization of the Prescription Drug User Fee Act (PDUFA..."
+        },
+        {
+            "title": "Information Collection: Scheduling Information for the Licensing of Accident Tolerant, Higher Burnup, and Increased Enrichment Fuels",
+            "type": "Notice",
+            "abstract": "The U.S. Nuclear Regulatory Commission (NRC) has recently submitted a request for renewal of an existing collection of information to the Office of Management and Budget (OMB) for review. The information collection is entitled, \"Scheduling Information for the Licensing of Accident Tolerant, Higher Burnup, and Increased Enrichment Fuels.\"",
+            "document_number": "2026-06169",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06169/information-collection-scheduling-information-for-the-licensing-of-accident-tolerant-higher-burnup",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06169.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06169.pdf?1774874714",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "NUCLEAR REGULATORY COMMISSION",
+                    "name": "Nuclear Regulatory Commission",
+                    "id": 383,
+                    "url": "https://www.federalregister.gov/agencies/nuclear-regulatory-commission",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/383",
+                    "parent_id": null,
+                    "slug": "nuclear-regulatory-commission"
+                }
+            ],
+            "excerpts": "The U.S. Nuclear Regulatory Commission (NRC) has recently submitted a request for renewal of an existing collection of information to the Office of Management and Budget (OMB) for review. The information collection is entitled, \"Scheduling Information..."
+        },
+        {
+            "title": "Proposed Collection; Comment Request",
+            "type": "Notice",
+            "abstract": "In compliance with the Paperwork Reduction Act of 1995, the Naval Sea Systems Command announces a proposed public information collection and seeks public comment on the provisions thereof. Comments are invited on: whether the proposed collection of information is necessary for the proper performance of the functions of the agency, including whether the information shall have practical utility; the accuracy of the agency's estimate of the burden of the proposed information collection; ways to enhance the quality, utility, and clarity of the information to be collected; and ways to minimize the burden of the information collection on respondents, including through the use of automated collection techniques or other forms of information technology.",
+            "document_number": "2026-06219",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06219/proposed-collection-comment-request",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06219.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06219.pdf?1774874719",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "DEPARTMENT OF DEFENSE",
+                    "name": "Defense Department",
+                    "id": 103,
+                    "url": "https://www.federalregister.gov/agencies/defense-department",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/103",
+                    "parent_id": null,
+                    "slug": "defense-department"
+                },
+                {
+                    "raw_name": "Department of the Navy",
+                    "name": "Navy Department",
+                    "id": 378,
+                    "url": "https://www.federalregister.gov/agencies/navy-department",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/378",
+                    "parent_id": 103,
+                    "slug": "navy-department"
+                }
+            ],
+            "excerpts": "In compliance with the Paperwork Reduction Act of 1995, the Naval Sea Systems Command announces a proposed public information collection and seeks public comment on the provisions thereof. Comments are invited on: whether the proposed collection of..."
+        },
+        {
+            "title": "City of Aspen; Notice of Availability of Environmental Assessment",
+            "type": "Notice",
+            "abstract": null,
+            "document_number": "2026-06200",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06200/city-of-aspen-notice-of-availability-of-environmental-assessment",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06200.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06200.pdf?1774874717",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "DEPARTMENT OF ENERGY",
+                    "name": "Energy Department",
+                    "id": 136,
+                    "url": "https://www.federalregister.gov/agencies/energy-department",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/136",
+                    "parent_id": null,
+                    "slug": "energy-department"
+                },
+                {
+                    "raw_name": "Federal Energy Regulatory Commission",
+                    "name": "Federal Energy Regulatory Commission",
+                    "id": 167,
+                    "url": "https://www.federalregister.gov/agencies/federal-energy-regulatory-commission",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/167",
+                    "parent_id": 136,
+                    "slug": "federal-energy-regulatory-commission"
+                }
+            ],
+            "excerpts": null
+        },
+        {
+            "title": "Sunshine Act Meetings",
+            "type": "Notice",
+            "abstract": null,
+            "document_number": "2026-06159",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06159/sunshine-act-meetings",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06159.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06159.pdf?1774624514",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "SECURITIES AND EXCHANGE COMMISSION",
+                    "name": "Securities and Exchange Commission",
+                    "id": 466,
+                    "url": "https://www.federalregister.gov/agencies/securities-and-exchange-commission",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/466",
+                    "parent_id": null,
+                    "slug": "securities-and-exchange-commission"
+                }
+            ],
+            "excerpts": null
+        },
+        {
+            "title": "Review of the Commission's Rules Governing the 896-901/935-940 MHz Band",
+            "type": "Rule",
+            "abstract": "In this document, the Federal Communications Commission (Commission or FCC) continues its efforts to expand broadband access in the 896-901/935-940 MHz band. This Report and Order now makes broadband available across all ten megahertz of this band. This Report and Order creates three options for 900 MHz licenses: a narrowband license; paired three-megahertz channels, called 3/3 broadband licenses: and paired five-megahertz channels, called 5/5 licenses.",
+            "document_number": "2026-06239",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06239/review-of-the-commissions-rules-governing-the-896-901935-940-mhz-band",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06239.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06239.pdf?1774874720",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "FEDERAL COMMUNICATIONS COMMISSION",
+                    "name": "Federal Communications Commission",
+                    "id": 161,
+                    "url": "https://www.federalregister.gov/agencies/federal-communications-commission",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/161",
+                    "parent_id": null,
+                    "slug": "federal-communications-commission"
+                }
+            ],
+            "excerpts": "In this document, the Federal Communications Commission (Commission or FCC) continues its efforts to expand broadband access in the 896-901/935-940 MHz band. This Report and Order now makes broadband available across all ten megahertz of this band...."
+        },
+        {
+            "title": "Submission for OMB Review; Comment Request",
+            "type": "Notice",
+            "abstract": "The DoD has submitted to OMB for clearance the following proposal for collection of information under the provisions of the Paperwork Reduction Act.",
+            "document_number": "2026-06218",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06218/submission-for-omb-review-comment-request",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06218.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06218.pdf?1774874719",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "DEPARTMENT OF DEFENSE",
+                    "name": "Defense Department",
+                    "id": 103,
+                    "url": "https://www.federalregister.gov/agencies/defense-department",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/103",
+                    "parent_id": null,
+                    "slug": "defense-department"
+                },
+                {
+                    "raw_name": "Office of the Secretary"
+                }
+            ],
+            "excerpts": "The DoD has submitted to OMB for clearance the following proposal for collection of information under the provisions of the Paperwork Reduction Act."
+        },
+        {
+            "title": "Aviastar-TU, 5 b. 7 Leningradsky prospect g. Moskva, 125040, Moscow, Russia; Order Renewing Temporary Denial of Export Privileges",
+            "type": "Notice",
+            "abstract": null,
+            "document_number": "2026-06161",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06161/aviastar-tu-5-b-7-leningradsky-prospect-g-moskva-125040-moscow-russia-order-renewing-temporary",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06161.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06161.pdf?1774874713",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "DEPARTMENT OF COMMERCE",
+                    "name": "Commerce Department",
+                    "id": 54,
+                    "url": "https://www.federalregister.gov/agencies/commerce-department",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/54",
+                    "parent_id": null,
+                    "slug": "commerce-department"
+                },
+                {
+                    "raw_name": "Bureau of Industry and Security",
+                    "name": "Industry and Security Bureau",
+                    "id": 241,
+                    "url": "https://www.federalregister.gov/agencies/industry-and-security-bureau",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/241",
+                    "parent_id": 54,
+                    "slug": "industry-and-security-bureau"
+                }
+            ],
+            "excerpts": null
+        },
+        {
+            "title": "Agency Information Collection Activities; Comment Request; FY 2026 Child Care Access Means Parents in School Annual Performance Report Package 84.335A",
+            "type": "Notice",
+            "abstract": "In accordance with the Paperwork Reduction Act (PRA) of 1995, the Department is proposing a reinstatement without change of a previously approved information collection request (ICR).",
+            "document_number": "2026-06175",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06175/agency-information-collection-activities-comment-request-fy-2026-child-care-access-means-parents-in",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06175.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06175.pdf?1774874714",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "DEPARTMENT OF EDUCATION",
+                    "name": "Education Department",
+                    "id": 126,
+                    "url": "https://www.federalregister.gov/agencies/education-department",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/126",
+                    "parent_id": null,
+                    "slug": "education-department"
+                }
+            ],
+            "excerpts": "In accordance with the Paperwork Reduction Act (PRA) of 1995, the Department is proposing a reinstatement without change of a previously approved information collection request (ICR)."
+        },
+        {
+            "title": "Proposed Reallotment of Fiscal Year 2025 Funds for the Low Income Home Energy Assistance Program",
+            "type": "Notice",
+            "abstract": "The ACF OCS announces a preliminary determination that funds from the federal fiscal year 2025 (FY25) Low Income Home Energy Assistance Program (LIHEAP) are available for reallocation to states, territories, tribes, and tribal organizations that received FY26 direct LIHEAP awards. The purpose of this proposed action is to redistribute FY25 annual LIHEAP funds and FY24 and FY25 Infrastructure Investment and Jobs Act (IIJA) funds that recipients were unable to obligate or carry over to FY26. No subrecipients of these recipients or other entities may apply for these funds.",
+            "document_number": "2026-06130",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06130/proposed-reallotment-of-fiscal-year-2025-funds-for-the-low-income-home-energy-assistance-program",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06130.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06130.pdf?1774874708",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "DEPARTMENT OF HEALTH AND HUMAN SERVICES",
+                    "name": "Health and Human Services Department",
+                    "id": 221,
+                    "url": "https://www.federalregister.gov/agencies/health-and-human-services-department",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/221",
+                    "parent_id": null,
+                    "slug": "health-and-human-services-department"
+                },
+                {
+                    "raw_name": "Administration for Children and Families",
+                    "name": "Children and Families Administration",
+                    "id": 49,
+                    "url": "https://www.federalregister.gov/agencies/children-and-families-administration",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/49",
+                    "parent_id": 221,
+                    "slug": "children-and-families-administration"
+                }
+            ],
+            "excerpts": "The ACF OCS announces a preliminary determination that funds from the federal fiscal year 2025 (FY25) Low Income Home Energy Assistance Program (LIHEAP) are available for reallocation to states, territories, tribes, and tribal organizations that..."
+        },
+        {
+            "title": "Center for Scientific Review; Notice of Closed Meetings",
+            "type": "Notice",
+            "abstract": null,
+            "document_number": "2026-06226",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06226/center-for-scientific-review-notice-of-closed-meetings",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06226.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06226.pdf?1774874720",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "DEPARTMENT OF HEALTH AND HUMAN SERVICES",
+                    "name": "Health and Human Services Department",
+                    "id": 221,
+                    "url": "https://www.federalregister.gov/agencies/health-and-human-services-department",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/221",
+                    "parent_id": null,
+                    "slug": "health-and-human-services-department"
+                },
+                {
+                    "raw_name": "National Institutes of Health",
+                    "name": "National Institutes of Health",
+                    "id": 353,
+                    "url": "https://www.federalregister.gov/agencies/national-institutes-of-health",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/353",
+                    "parent_id": 221,
+                    "slug": "national-institutes-of-health"
+                }
+            ],
+            "excerpts": null
+        },
+        {
+            "title": "Notice of Realty Action: Direct Sale of Public Lands in La Paz County, AZ",
+            "type": "Notice",
+            "abstract": "The Bureau of Land Management (BLM) proposes a non-competitive (direct) sale of a parcel of BLM-managed public lands in Arizona to permanently resolve management challenges of an isolated tract without public access, to resolve its split-estate status, and to facilitate orderly economic development in a way that would benefit local communities. The parcel, located in La Paz County, contains 640 acres and, if approved, would be sold to 174 Power Global, LLC. The sale would be subject to the applicable provisions of the Federal Land Policy and Management Act of 1976, as amended (FLPMA), and the BLM land sale regulations.",
+            "document_number": "2026-06225",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06225/notice-of-realty-action-direct-sale-of-public-lands-in-la-paz-county-az",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06225.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06225.pdf?1774874720",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "DEPARTMENT OF THE INTERIOR",
+                    "name": "Interior Department",
+                    "id": 253,
+                    "url": "https://www.federalregister.gov/agencies/interior-department",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/253",
+                    "parent_id": null,
+                    "slug": "interior-department"
+                },
+                {
+                    "raw_name": "Bureau of Land Management",
+                    "name": "Land Management Bureau",
+                    "id": 275,
+                    "url": "https://www.federalregister.gov/agencies/land-management-bureau",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/275",
+                    "parent_id": 253,
+                    "slug": "land-management-bureau"
+                }
+            ],
+            "excerpts": "The Bureau of Land Management (BLM) proposes a non-competitive (direct) sale of a parcel of BLM-managed public lands in Arizona to permanently resolve management challenges of an isolated tract without public access, to resolve its split-estate status,..."
+        },
+        {
+            "title": "Meeting of the Religious Liberty Commission",
+            "type": "Notice",
+            "abstract": "The DOJ is publishing this notice to announce the seventh Federal advisory committee meeting of the Religious Liberty Commission (Commission).",
+            "document_number": "2026-06208",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06208/meeting-of-the-religious-liberty-commission",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06208.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06208.pdf?1774642512",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "DEPARTMENT OF JUSTICE",
+                    "name": "Justice Department",
+                    "id": 268,
+                    "url": "https://www.federalregister.gov/agencies/justice-department",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/268",
+                    "parent_id": null,
+                    "slug": "justice-department"
+                }
+            ],
+            "excerpts": "The DOJ is publishing this notice to announce the seventh Federal advisory committee meeting of the Religious Liberty Commission (Commission)."
+        },
+        {
+            "title": "Agency Information Collection Activities; Submission for OMB Review; Comment Request; Multiple Departmental Offices Information Collection Requests",
+            "type": "Notice",
+            "abstract": "The Department of the Treasury will submit the following information collection requests to the Office of Management and Budget (OMB) for review and clearance in accordance with the Paperwork Reduction Act of 1995, on or after the date of publication of this notice. The public is invited to submit comments on these requests.",
+            "document_number": "2026-06191",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06191/agency-information-collection-activities-submission-for-omb-review-comment-request-multiple",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06191.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06191.pdf?1774874716",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "DEPARTMENT OF THE TREASURY",
+                    "name": "Treasury Department",
+                    "id": 497,
+                    "url": "https://www.federalregister.gov/agencies/treasury-department",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/497",
+                    "parent_id": null,
+                    "slug": "treasury-department"
+                }
+            ],
+            "excerpts": "The Department of the Treasury will submit the following information collection requests to the Office of Management and Budget (OMB) for review and clearance in accordance with the Paperwork Reduction Act of 1995, on or after the date of publication..."
+        },
+        {
+            "title": "Agency Information Collection Activities; Submission for OMB Review; Comment Request; Information Collection Requirements in Connection With the Imposition of Special Measures",
+            "type": "Notice",
+            "abstract": "The Department of the Treasury will submit the following information collection requests to the Office of Management and Budget (OMB) for review and clearance in accordance with the Paperwork Reduction Act of 1995, on or after the date of publication of this notice. The public is invited to submit comments on these requests.",
+            "document_number": "2026-06192",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06192/agency-information-collection-activities-submission-for-omb-review-comment-request-information",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06192.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06192.pdf?1774874716",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "DEPARTMENT OF THE TREASURY",
+                    "name": "Treasury Department",
+                    "id": 497,
+                    "url": "https://www.federalregister.gov/agencies/treasury-department",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/497",
+                    "parent_id": null,
+                    "slug": "treasury-department"
+                }
+            ],
+            "excerpts": "The Department of the Treasury will submit the following information collection requests to the Office of Management and Budget (OMB) for review and clearance in accordance with the Paperwork Reduction Act of 1995, on or after the date of publication..."
+        },
+        {
+            "title": "Agency Information Collection Activities; Submission for OMB Review; Comment Request; Multiple Internal Revenue Service Information Collection Requests",
+            "type": "Notice",
+            "abstract": "The Department of the Treasury will submit the following information collection requests to the Office of Management and Budget (OMB) for review and clearance in accordance with the Paperwork Reduction Act of 1995, on or after the date of publication of this notice. The public is invited to submit comments on these requests.",
+            "document_number": "2026-06189",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06189/agency-information-collection-activities-submission-for-omb-review-comment-request-multiple-internal",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06189.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06189.pdf?1774874716",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "DEPARTMENT OF THE TREASURY",
+                    "name": "Treasury Department",
+                    "id": 497,
+                    "url": "https://www.federalregister.gov/agencies/treasury-department",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/497",
+                    "parent_id": null,
+                    "slug": "treasury-department"
+                }
+            ],
+            "excerpts": "The Department of the Treasury will submit the following information collection requests to the Office of Management and Budget (OMB) for review and clearance in accordance with the Paperwork Reduction Act of 1995, on or after the date of publication..."
+        },
+        {
+            "title": "Self-Regulatory Organizations; NYSE Arca, Inc.; Notice of Filing and Immediate Effectiveness of a Proposed Rule Change To Modify the NYSE Arca Options Fee Schedule To Waive the Combined Cap on Submitting Broker Credits Paid for QCC Trades and Floor Broker Rebates Paid Through the Manual Billable Rebate Program for the Month of March 2026",
+            "type": "Notice",
+            "abstract": null,
+            "document_number": "2026-06158",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06158/self-regulatory-organizations-nyse-arca-inc-notice-of-filing-and-immediate-effectiveness-of-a",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06158.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06158.pdf?1774874713",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "SECURITIES AND EXCHANGE COMMISSION",
+                    "name": "Securities and Exchange Commission",
+                    "id": 466,
+                    "url": "https://www.federalregister.gov/agencies/securities-and-exchange-commission",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/466",
+                    "parent_id": null,
+                    "slug": "securities-and-exchange-commission"
+                }
+            ],
+            "excerpts": null
+        },
+        {
+            "title": "Agency Information Collection Activities; Submission to the Office of Management and Budget for Review and Approval; Comment Request; Day of Service Application Instructions (MLK & 9/11)",
+            "type": "Notice",
+            "abstract": "The Corporation for National and Community Service, operating as AmeriCorps, has submitted a public information collection request (ICR) entitled Day of Service Application Instructions (MLK & 9/11) for review and approval in accordance with the Paperwork Reduction Act.",
+            "document_number": "2026-06137",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06137/agency-information-collection-activities-submission-to-the-office-of-management-and-budget-for",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06137.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06137.pdf?1774874709",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "CORPORATION FOR NATIONAL AND COMMUNITY SERVICE",
+                    "name": "Corporation for National and Community Service",
+                    "id": 91,
+                    "url": "https://www.federalregister.gov/agencies/corporation-for-national-and-community-service",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/91",
+                    "parent_id": null,
+                    "slug": "corporation-for-national-and-community-service"
+                }
+            ],
+            "excerpts": "The Corporation for National and Community Service, operating as AmeriCorps, has submitted a public information collection request (ICR) entitled Day of Service Application Instructions (MLK & 9/11) for review and approval in accordance with the..."
+        },
+        {
+            "title": "Initiation of Antidumping and Countervailing Duty Administrative Reviews",
+            "type": "Notice",
+            "abstract": "The U.S. Department of Commerce (Commerce) has received requests to conduct administrative reviews of various antidumping duty (AD) and countervailing duty (CVD) orders with February anniversary dates. In accordance with Commerce's regulations, we are initiating those administrative reviews.",
+            "document_number": "2026-06127",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06127/initiation-of-antidumping-and-countervailing-duty-administrative-reviews",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06127.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06127.pdf?1774874708",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "DEPARTMENT OF COMMERCE",
+                    "name": "Commerce Department",
+                    "id": 54,
+                    "url": "https://www.federalregister.gov/agencies/commerce-department",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/54",
+                    "parent_id": null,
+                    "slug": "commerce-department"
+                },
+                {
+                    "raw_name": "International Trade Administration",
+                    "name": "International Trade Administration",
+                    "id": 261,
+                    "url": "https://www.federalregister.gov/agencies/international-trade-administration",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/261",
+                    "parent_id": 54,
+                    "slug": "international-trade-administration"
+                }
+            ],
+            "excerpts": "The U.S. Department of Commerce (Commerce) has received requests to conduct administrative reviews of various antidumping duty (AD) and countervailing duty (CVD) orders with February anniversary dates. In accordance with Commerce's regulations, we are..."
+        },
+        {
+            "title": "Agency Information Collection Activities: Proposed Collection; Comment Request",
+            "type": "Notice",
+            "abstract": "The Centers for Medicare & Medicaid Services (CMS) is announcing an opportunity for the public to comment on CMS' intention to collect information from the public. Under the Paperwork Reduction Act of 1995 (PRA), federal agencies are required to publish notice in the Federal Register concerning each proposed collection of information (including each proposed extension or reinstatement of an existing collection of information) and to allow 60 days for public comment on the proposed action. Interested persons are invited to send comments regarding our burden estimates or any other aspect of this collection of information, including the necessity and utility of the proposed information collection for the proper performance of the agency's functions, the accuracy of the estimated burden, ways to enhance the quality, utility, and clarity of the information to be collected, and the use of automated collection techniques or other forms of information technology to minimize the information collection burden.",
+            "document_number": "2026-06170",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06170/agency-information-collection-activities-proposed-collection-comment-request",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06170.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06170.pdf?1774874714",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "DEPARTMENT OF HEALTH AND HUMAN SERVICES",
+                    "name": "Health and Human Services Department",
+                    "id": 221,
+                    "url": "https://www.federalregister.gov/agencies/health-and-human-services-department",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/221",
+                    "parent_id": null,
+                    "slug": "health-and-human-services-department"
+                },
+                {
+                    "raw_name": "Centers for Medicare & Medicaid Services",
+                    "name": "Centers for Medicare & Medicaid Services",
+                    "id": 45,
+                    "url": "https://www.federalregister.gov/agencies/centers-for-medicare-medicaid-services",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/45",
+                    "parent_id": 221,
+                    "slug": "centers-for-medicare-medicaid-services"
+                }
+            ],
+            "excerpts": "The Centers for Medicare & Medicaid Services (CMS) is announcing an opportunity for the public to comment on CMS' intention to collect information from the public. Under the Paperwork Reduction Act of 1995 (PRA), federal agencies are required to..."
+        },
+        {
+            "title": "30-Day Notice of Proposed Information Collection: Request To Change End-User, End-Use and/or Destination of Hardware and Open General Licenses",
+            "type": "Notice",
+            "abstract": "The Department of State has submitted the information collection described below to the Office of Management and Budget (OMB) for approval. In accordance with the Paperwork Reduction Act of 1995 we are requesting comments on this collection from all interested individuals and organizations. The purpose of this Notice is to allow 30 days for public comment.",
+            "document_number": "2026-06209",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06209/30-day-notice-of-proposed-information-collection-request-to-change-end-user-end-use-andor",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06209.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06209.pdf?1774874718",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "DEPARTMENT OF STATE",
+                    "name": "State Department",
+                    "id": 476,
+                    "url": "https://www.federalregister.gov/agencies/state-department",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/476",
+                    "parent_id": null,
+                    "slug": "state-department"
+                }
+            ],
+            "excerpts": "The Department of State has submitted the information collection described below to the Office of Management and Budget (OMB) for approval. In accordance with the Paperwork Reduction Act of 1995 we are requesting comments on this collection from all..."
+        },
+        {
+            "title": "Information Collection: Infrastructure Investment and Jobs Act Financial Assistance to Facilities That Purchase and Process Byproducts for Ecosystem Restoration (ALN 10.725) Wood Products Infrastructure Assistance (WPIA)",
+            "type": "Notice",
+            "abstract": "In accordance with the Paperwork Reduction Act of 1995, the Forest Service (Agency) is seeking comments from all interested individuals and organizations on the extension with no revision of a currently approved information collection, Infrastructure Investment and Jobs Act Financial Assistance to Facilities that Purchase and Process Byproducts for Ecosystem Restoration (ALN 10.725) Wood Products Infrastructure Assistance (WPIA).",
+            "document_number": "2026-06139",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06139/information-collection-infrastructure-investment-and-jobs-act-financial-assistance-to-facilities",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06139.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06139.pdf?1774874709",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "DEPARTMENT OF AGRICULTURE",
+                    "name": "Agriculture Department",
+                    "id": 12,
+                    "url": "https://www.federalregister.gov/agencies/agriculture-department",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/12",
+                    "parent_id": null,
+                    "slug": "agriculture-department"
+                },
+                {
+                    "raw_name": "Forest Service",
+                    "name": "Forest Service",
+                    "id": 209,
+                    "url": "https://www.federalregister.gov/agencies/forest-service",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/209",
+                    "parent_id": 12,
+                    "slug": "forest-service"
+                }
+            ],
+            "excerpts": "In accordance with the Paperwork Reduction Act of 1995, the Forest Service (Agency) is seeking comments from all interested individuals and organizations on the extension with no revision of a currently approved information collection, Infrastructure..."
+        },
+        {
+            "title": "Proposed Collection; Comment Request",
+            "type": "Notice",
+            "abstract": "In compliance with the Paperwork Reduction Act of 1995, the United States Military Academy (USMA) announces a proposed public information collection and seeks public comment on the provisions thereof. Comments are invited on: whether the proposed collection of information is necessary for the proper performance of the functions of the agency, including whether the information shall have practical utility; the accuracy of the agency's estimate of the burden of the proposed information collection; ways to enhance the quality, utility, and clarity of the information to be collected; and ways to minimize the burden of the information collection on respondents, including through the use of automated collection techniques or other forms of information technology.",
+            "document_number": "2026-06215",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06215/proposed-collection-comment-request",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06215.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06215.pdf?1774874718",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "DEPARTMENT OF DEFENSE",
+                    "name": "Defense Department",
+                    "id": 103,
+                    "url": "https://www.federalregister.gov/agencies/defense-department",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/103",
+                    "parent_id": null,
+                    "slug": "defense-department"
+                },
+                {
+                    "raw_name": "Department of the Army",
+                    "name": "Army Department",
+                    "id": 32,
+                    "url": "https://www.federalregister.gov/agencies/army-department",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/32",
+                    "parent_id": 103,
+                    "slug": "army-department"
+                }
+            ],
+            "excerpts": "In compliance with the Paperwork Reduction Act of 1995, the United States Military Academy (USMA) announces a proposed public information collection and seeks public comment on the provisions thereof. Comments are invited on: whether the proposed..."
+        },
+        {
+            "title": "Delvin Warner; Notice of Pending Jurisdictional Inquiry, and Soliciting Comments, Protests and Motions To Intervene",
+            "type": "Notice",
+            "abstract": null,
+            "document_number": "2026-06199",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06199/delvin-warner-notice-of-pending-jurisdictional-inquiry-and-soliciting-comments-protests-and-motions",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06199.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06199.pdf?1774874717",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "DEPARTMENT OF ENERGY",
+                    "name": "Energy Department",
+                    "id": 136,
+                    "url": "https://www.federalregister.gov/agencies/energy-department",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/136",
+                    "parent_id": null,
+                    "slug": "energy-department"
+                },
+                {
+                    "raw_name": "Federal Energy Regulatory Commission",
+                    "name": "Federal Energy Regulatory Commission",
+                    "id": 167,
+                    "url": "https://www.federalregister.gov/agencies/federal-energy-regulatory-commission",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/167",
+                    "parent_id": 136,
+                    "slug": "federal-energy-regulatory-commission"
+                }
+            ],
+            "excerpts": null
+        },
+        {
+            "title": "Proposed Collection; Comment Request",
+            "type": "Notice",
+            "abstract": "In compliance with the Paperwork Reduction Act of 1995, the United States (U.S.) Army Installation Management Command, G1 Passport Services Division/DoD Passport and Visa announces a proposed public information collection and seeks public comment on the provisions thereof. Comments are invited on: whether the proposed collection of information is necessary for the proper performance of the functions of the agency, including whether the information shall have practical utility; the accuracy of the agency's estimate of the burden of the proposed information collection; ways to enhance the quality, utility, and clarity of the information to be collected; and ways to minimize the burden of the information collection on respondents, including through the use of automated collection techniques or other forms of information technology.",
+            "document_number": "2026-06220",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06220/proposed-collection-comment-request",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06220.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06220.pdf?1774874719",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "DEPARTMENT OF DEFENSE",
+                    "name": "Defense Department",
+                    "id": 103,
+                    "url": "https://www.federalregister.gov/agencies/defense-department",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/103",
+                    "parent_id": null,
+                    "slug": "defense-department"
+                },
+                {
+                    "raw_name": "Department of the Army",
+                    "name": "Army Department",
+                    "id": 32,
+                    "url": "https://www.federalregister.gov/agencies/army-department",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/32",
+                    "parent_id": 103,
+                    "slug": "army-department"
+                }
+            ],
+            "excerpts": "In compliance with the Paperwork Reduction Act of 1995, the United States (U.S.) Army Installation Management Command, G1 Passport Services Division/DoD Passport and Visa announces a proposed public information collection and seeks public comment on..."
+        },
+        {
+            "title": "Proposed Collection; Comment Request",
+            "type": "Notice",
+            "abstract": "In compliance with the Paperwork Reduction Act of 1995, the WHS announces a proposed public information collection and seeks public comment on the provisions thereof. Comments are invited on: whether the proposed collection of information is necessary for the proper performance of the functions of the agency, including whether the information shall have practical utility; the accuracy of the agency's estimate of the burden of the proposed information collection; ways to enhance the quality, utility, and clarity of the information to be collected; and ways to minimize the burden of the information collection on respondents, including through the use of automated collection techniques or other forms of information technology.",
+            "document_number": "2026-06222",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06222/proposed-collection-comment-request",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06222.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06222.pdf?1774874719",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "DEPARTMENT OF DEFENSE",
+                    "name": "Defense Department",
+                    "id": 103,
+                    "url": "https://www.federalregister.gov/agencies/defense-department",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/103",
+                    "parent_id": null,
+                    "slug": "defense-department"
+                },
+                {
+                    "raw_name": "Office of the Secretary"
+                }
+            ],
+            "excerpts": "In compliance with the Paperwork Reduction Act of 1995, the WHS announces a proposed public information collection and seeks public comment on the provisions thereof. Comments are invited on: whether the proposed collection of information is necessary..."
+        },
+        {
+            "title": "Sunshine Act Meetings",
+            "type": "Notice",
+            "abstract": "Public Meeting: U.S. Election Assistance Commission Local Leadership Council 2026 Annual Meeting.",
+            "document_number": "2026-06180",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06180/sunshine-act-meetings",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06180.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06180.pdf?1774624515",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "ELECTION ASSISTANCE COMMISSION",
+                    "name": "Election Assistance Commission",
+                    "id": 127,
+                    "url": "https://www.federalregister.gov/agencies/election-assistance-commission",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/127",
+                    "parent_id": null,
+                    "slug": "election-assistance-commission"
+                }
+            ],
+            "excerpts": "Public Meeting: U.S. Election Assistance Commission Local Leadership Council 2026 Annual Meeting."
+        },
+        {
+            "title": "Notice of Agreements Filed",
+            "type": "Notice",
+            "abstract": null,
+            "document_number": "2026-06205",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06205/notice-of-agreements-filed",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06205.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06205.pdf?1774874717",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "FEDERAL MARITIME COMMISSION",
+                    "name": "Federal Maritime Commission",
+                    "id": 178,
+                    "url": "https://www.federalregister.gov/agencies/federal-maritime-commission",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/178",
+                    "parent_id": null,
+                    "slug": "federal-maritime-commission"
+                }
+            ],
+            "excerpts": null
+        },
+        {
+            "title": "Sunshine Act Meetings",
+            "type": "Notice",
+            "abstract": null,
+            "document_number": "2026-06147",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06147/sunshine-act-meetings",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06147.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06147.pdf?1774624514",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "SECURITIES AND EXCHANGE COMMISSION",
+                    "name": "Securities and Exchange Commission",
+                    "id": 466,
+                    "url": "https://www.federalregister.gov/agencies/securities-and-exchange-commission",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/466",
+                    "parent_id": null,
+                    "slug": "securities-and-exchange-commission"
+                }
+            ],
+            "excerpts": null
+        },
+        {
+            "title": "Self-Regulatory Organizations; Nasdaq MRX, LLC; Notice of Filing of a Proposed Rule Change To Adopt Extended Trading Hours for Eligible Equity and Index Options",
+            "type": "Notice",
+            "abstract": null,
+            "document_number": "2026-06153",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06153/self-regulatory-organizations-nasdaq-mrx-llc-notice-of-filing-of-a-proposed-rule-change-to-adopt",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06153.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06153.pdf?1774874712",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "SECURITIES AND EXCHANGE COMMISSION",
+                    "name": "Securities and Exchange Commission",
+                    "id": 466,
+                    "url": "https://www.federalregister.gov/agencies/securities-and-exchange-commission",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/466",
+                    "parent_id": null,
+                    "slug": "securities-and-exchange-commission"
+                }
+            ],
+            "excerpts": null
+        },
+        {
+            "title": "Modification of Class E Airspace; Denver International Airport, Denver, CO",
+            "type": "Rule",
+            "abstract": "This action modifies the Class E airspace extending upward from 700 feet above the surface and removes the Class E airspace extending upward from 1,200 feet above the surface at Denver International Airport, Denver, CO. Additionally, this action makes an administrative modification to the airport's Class E airspace legal description. These actions support the safety and management of instrument flight rules (IFR) operations within the airspace described herein.",
+            "document_number": "2026-06214",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06214/modification-of-class-e-airspace-denver-international-airport-denver-co",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06214.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06214.pdf?1774874718",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "DEPARTMENT OF TRANSPORTATION",
+                    "name": "Transportation Department",
+                    "id": 492,
+                    "url": "https://www.federalregister.gov/agencies/transportation-department",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/492",
+                    "parent_id": null,
+                    "slug": "transportation-department"
+                },
+                {
+                    "raw_name": "Federal Aviation Administration",
+                    "name": "Federal Aviation Administration",
+                    "id": 159,
+                    "url": "https://www.federalregister.gov/agencies/federal-aviation-administration",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/159",
+                    "parent_id": 492,
+                    "slug": "federal-aviation-administration"
+                }
+            ],
+            "excerpts": "This action modifies the Class E airspace extending upward from 700 feet above the surface and removes the Class E airspace extending upward from 1,200 feet above the surface at Denver International Airport, Denver, CO. Additionally, this action makes..."
+        },
+        {
+            "title": "Self-Regulatory Organizations; NYSE American LLC; Notice of Filing and Immediate Effectiveness of a Proposed Rule Change To Amend the NYSE American Options Fee Schedule To Adopt Fees for Trading in Options Overlying the MSCI EAFE Index and the MSCI Emerging Markets Index",
+            "type": "Notice",
+            "abstract": null,
+            "document_number": "2026-06157",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06157/self-regulatory-organizations-nyse-american-llc-notice-of-filing-and-immediate-effectiveness-of-a",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06157.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06157.pdf?1774874713",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "SECURITIES AND EXCHANGE COMMISSION",
+                    "name": "Securities and Exchange Commission",
+                    "id": 466,
+                    "url": "https://www.federalregister.gov/agencies/securities-and-exchange-commission",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/466",
+                    "parent_id": null,
+                    "slug": "securities-and-exchange-commission"
+                }
+            ],
+            "excerpts": null
+        },
+        {
+            "title": "Single Family Housing Guaranteed Loan Program-Income Producing Accessory Dwelling Unit (ADU) Provisions",
+            "type": "Proposed Rule",
+            "abstract": "The Rural Housing Service (RHS or the Agency), an agency of the Rural Development mission area within the United States Department of Agriculture (USDA), is issuing a proposed rule to amend the current Single Family Housing Guaranteed Loan Program (SFHGLP) regulation. These proposed changes are intended to allow the Agency to finance a single family home with a single or multiple income producing Accessory Dwelling Units (ADU). Additionally, we propose to clarify that borrowers can finance properties with features designed to accommodate home-based operations with non-commercial real estate features. The plain language summary of the proposal is available on Regulations.gov in the docket for rulemaking.",
+            "document_number": "2026-06173",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06173/single-family-housing-guaranteed-loan-program-income-producing-accessory-dwelling-unit-adu",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06173.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06173.pdf?1774874714",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "DEPARTMENT OF AGRICULTURE",
+                    "name": "Agriculture Department",
+                    "id": 12,
+                    "url": "https://www.federalregister.gov/agencies/agriculture-department",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/12",
+                    "parent_id": null,
+                    "slug": "agriculture-department"
+                },
+                {
+                    "raw_name": "Rural Housing Service",
+                    "name": "Rural Housing Service",
+                    "id": 458,
+                    "url": "https://www.federalregister.gov/agencies/rural-housing-service",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/458",
+                    "parent_id": 12,
+                    "slug": "rural-housing-service"
+                }
+            ],
+            "excerpts": "The Rural Housing Service (RHS or the Agency), an agency of the Rural Development mission area within the United States Department of Agriculture (USDA), is issuing a proposed rule to amend the current Single Family Housing Guaranteed Loan Program..."
+        },
+        {
+            "title": "Parcel Dimension Compliance",
+            "type": "Rule",
+            "abstract": "The Postal Service is amending Mailing Standards of the United States Postal Service, Domestic Mail Manual (DMM[supreg]) in various sections to expand the current requirement to include accurate parcel dimensions in a manifest.",
+            "document_number": "2026-06223",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06223/parcel-dimension-compliance",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06223.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06223.pdf?1774874719",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "POSTAL SERVICE",
+                    "name": "Postal Service",
+                    "id": 410,
+                    "url": "https://www.federalregister.gov/agencies/postal-service",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/410",
+                    "parent_id": null,
+                    "slug": "postal-service"
+                }
+            ],
+            "excerpts": "The Postal Service is amending Mailing Standards of the United States Postal Service, Domestic Mail Manual (DMM[supreg]) in various sections to expand the current requirement to include accurate parcel dimensions in a manifest."
+        },
+        {
+            "title": "Addressing DEI Discrimination by Federal Contractors",
+            "type": "Presidential Document",
+            "abstract": null,
+            "document_number": "2026-06286",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06286/addressing-dei-discrimination-by-federal-contractors",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06286.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06286.pdf?1774883710",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "EXECUTIVE OFFICE OF THE PRESIDENT",
+                    "name": "Executive Office of the President",
+                    "id": 538,
+                    "url": "https://www.federalregister.gov/agencies/executive-office-of-the-president",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/538",
+                    "parent_id": null,
+                    "slug": "executive-office-of-the-president"
+                }
+            ],
+            "excerpts": null
+        },
+        {
+            "title": "Addition of Preclearance Facility at Billy Bishop Toronto City Airport",
+            "type": "Notice",
+            "abstract": "This document announces that U.S. Customs and Border Protection (CBP) has opened an additional preclearance facility in Toronto, Ontario, Canada, at the Billy Bishop Toronto City Airport. Preclearance operations allow CBP to inspect and admit travelers and their goods to the United States prior to boarding in a foreign location, creating opportunities for increased security and efficiency. Preclearance enables travelers and their baggage to complete immigration, customs, and agriculture inspections by CBP officers and specialists in a foreign location before boarding a direct flight to the United States, generally eliminating the need for additional CBP (or other U.S. agency) processing or security screening upon arrival.",
+            "document_number": "2026-06164",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06164/addition-of-preclearance-facility-at-billy-bishop-toronto-city-airport",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06164.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06164.pdf?1774874713",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "DEPARTMENT OF HOMELAND SECURITY",
+                    "name": "Homeland Security Department",
+                    "id": 227,
+                    "url": "https://www.federalregister.gov/agencies/homeland-security-department",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/227",
+                    "parent_id": null,
+                    "slug": "homeland-security-department"
+                },
+                {
+                    "raw_name": "U.S. Customs and Border Protection",
+                    "name": "U.S. Customs and Border Protection",
+                    "id": 501,
+                    "url": "https://www.federalregister.gov/agencies/u-s-customs-and-border-protection",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/501",
+                    "parent_id": 227,
+                    "slug": "u-s-customs-and-border-protection"
+                }
+            ],
+            "excerpts": "This document announces that U.S. Customs and Border Protection (CBP) has opened an additional preclearance facility in Toronto, Ontario, Canada, at the Billy Bishop Toronto City Airport. Preclearance operations allow CBP to inspect and admit travelers..."
+        },
+        {
+            "title": "Rules Regarding Off-the-Record Procedures",
+            "type": "Rule",
+            "abstract": "The Commission is revising its rules of practice and procedure to clarify the scope of permissible informal, off-the-record procedures discussed at Commission prehearing conferences.",
+            "document_number": "2026-06176",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06176/rules-regarding-off-the-record-procedures",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06176.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06176.pdf?1774874714",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "POSTAL REGULATORY COMMISSION",
+                    "name": "Postal Regulatory Commission",
+                    "id": 409,
+                    "url": "https://www.federalregister.gov/agencies/postal-regulatory-commission",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/409",
+                    "parent_id": null,
+                    "slug": "postal-regulatory-commission"
+                }
+            ],
+            "excerpts": "The Commission is revising its rules of practice and procedure to clarify the scope of permissible informal, off-the-record procedures discussed at Commission prehearing conferences."
+        },
+        {
+            "title": "Float Glass Products From China and Malaysia; Determinations",
+            "type": "Notice",
+            "abstract": null,
+            "document_number": "2026-06129",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06129/float-glass-products-from-china-and-malaysia-determinations",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06129.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06129.pdf?1774874708",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "INTERNATIONAL TRADE COMMISSION",
+                    "name": "International Trade Commission",
+                    "id": 262,
+                    "url": "https://www.federalregister.gov/agencies/international-trade-commission",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/262",
+                    "parent_id": null,
+                    "slug": "international-trade-commission"
+                }
+            ],
+            "excerpts": null
+        },
+        {
+            "title": "Notice of Extension of the Deadline for Determining the Adequacy of the Antidumping and Countervailing Duty Petitions: Lithium Hexafluorophosphate From the People's Republic of China",
+            "type": "Notice",
+            "abstract": null,
+            "document_number": "2026-06128",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06128/notice-of-extension-of-the-deadline-for-determining-the-adequacy-of-the-antidumping-and",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06128.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06128.pdf?1774874708",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "DEPARTMENT OF COMMERCE",
+                    "name": "Commerce Department",
+                    "id": 54,
+                    "url": "https://www.federalregister.gov/agencies/commerce-department",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/54",
+                    "parent_id": null,
+                    "slug": "commerce-department"
+                },
+                {
+                    "raw_name": "International Trade Administration",
+                    "name": "International Trade Administration",
+                    "id": 261,
+                    "url": "https://www.federalregister.gov/agencies/international-trade-administration",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/261",
+                    "parent_id": 54,
+                    "slug": "international-trade-administration"
+                }
+            ],
+            "excerpts": null
+        },
+        {
+            "title": "Regan Capital Alternative Income Fund and Regan Capital, LLC",
+            "type": "Notice",
+            "abstract": null,
+            "document_number": "2026-06140",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06140/regan-capital-alternative-income-fund-and-regan-capital-llc",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06140.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06140.pdf?1774874710",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "SECURITIES AND EXCHANGE COMMISSION",
+                    "name": "Securities and Exchange Commission",
+                    "id": 466,
+                    "url": "https://www.federalregister.gov/agencies/securities-and-exchange-commission",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/466",
+                    "parent_id": null,
+                    "slug": "securities-and-exchange-commission"
+                }
+            ],
+            "excerpts": null
+        },
+        {
+            "title": "Codex Alimentarius Commission: Meeting of the Codex Committee on Food Labelling",
+            "type": "Notice",
+            "abstract": "The U.S. Codex Office is sponsoring a public meeting on April 23, 2026. The objective of the public meeting is to provide information and receive public comments on agenda items and draft U.S. position to be discussed at the 49th Session of the Codex Committee on Food Labelling (CCFL49) of the Codex Alimentarius Commission (CAC). CCFL49 will be held in Ottawa, Canada, from May 11 to 15, 2026. The U.S. Manager for Codex Alimentarius and the Under Secretary for Trade and Foreign Agricultural Affairs recognize the importance of providing interested parties the opportunity to obtain background information on the 49th Session of the CCFL and to address items on the agenda.",
+            "document_number": "2026-06134",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06134/codex-alimentarius-commission-meeting-of-the-codex-committee-on-food-labelling",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06134.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06134.pdf?1774874708",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "DEPARTMENT OF AGRICULTURE",
+                    "name": "Agriculture Department",
+                    "id": 12,
+                    "url": "https://www.federalregister.gov/agencies/agriculture-department",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/12",
+                    "parent_id": null,
+                    "slug": "agriculture-department"
+                },
+                {
+                    "raw_name": "U.S. Codex Office",
+                    "name": "U.S. Codex Office",
+                    "id": 597,
+                    "url": "https://www.federalregister.gov/agencies/us-codex-office",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/597",
+                    "parent_id": 12,
+                    "slug": "us-codex-office"
+                }
+            ],
+            "excerpts": "The U.S. Codex Office is sponsoring a public meeting on April 23, 2026. The objective of the public meeting is to provide information and receive public comments on agenda items and draft U.S. position to be discussed at the 49th Session of the Codex..."
+        },
+        {
+            "title": "Foreign-Trade Zone (FTZ) 30, Notification of Proposed Production Activity; Stadler US Inc; (Passenger Rolling Stock); Salt Lake City, Utah",
+            "type": "Notice",
+            "abstract": null,
+            "document_number": "2026-06194",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06194/foreign-trade-zone-ftz-30-notification-of-proposed-production-activity-stadler-us-inc-passenger",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06194.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06194.pdf?1774874716",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "DEPARTMENT OF COMMERCE",
+                    "name": "Commerce Department",
+                    "id": 54,
+                    "url": "https://www.federalregister.gov/agencies/commerce-department",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/54",
+                    "parent_id": null,
+                    "slug": "commerce-department"
+                },
+                {
+                    "raw_name": "Foreign-Trade Zones Board",
+                    "name": "Foreign-Trade Zones Board",
+                    "id": 208,
+                    "url": "https://www.federalregister.gov/agencies/foreign-trade-zones-board",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/208",
+                    "parent_id": 54,
+                    "slug": "foreign-trade-zones-board"
+                }
+            ],
+            "excerpts": null
+        },
+        {
+            "title": "Revised Non-Foreign Overseas Per Diem Rates",
+            "type": "Notice",
+            "abstract": "DHRA publishes this Civilian Personnel Per Diem Bulletin Number 331. Bulletin Number 331 lists current per diem rates prescribed for reimbursement of subsistence expenses while on official Government travel to Alaska, Hawaii, the Commonwealth of Puerto Rico, and the possessions of the U.S. The Calendar Year (CY) 2026 lodging rate review for Puerto Rico resulted in rate changes for multiple locations.",
+            "document_number": "2026-06217",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06217/revised-non-foreign-overseas-per-diem-rates",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06217.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06217.pdf?1774874719",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "DEPARTMENT OF DEFENSE",
+                    "name": "Defense Department",
+                    "id": 103,
+                    "url": "https://www.federalregister.gov/agencies/defense-department",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/103",
+                    "parent_id": null,
+                    "slug": "defense-department"
+                },
+                {
+                    "raw_name": "Office of the Secretary"
+                }
+            ],
+            "excerpts": "DHRA publishes this Civilian Personnel Per Diem Bulletin Number 331. Bulletin Number 331 lists current per diem rates prescribed for reimbursement of subsistence expenses while on official Government travel to Alaska, Hawaii, the Commonwealth of Puerto..."
+        },
+        {
+            "title": "Competition Announcement; Training of Interpreters for Individuals Who Are Deaf or Hard of Hearing and Individuals Who Are DeafBlind",
+            "type": "Notice",
+            "abstract": "The Department of Education (ED) announces the opportunity to apply for competitive grants for the Fiscal Year (FY) 2026 under the Training of Interpreters for Individuals Who Are Deaf or Hard of Hearing and Individuals Who Are DeafBlind (Interpreter Training) program, Assistance Listing Number (ALN) 84.160D.",
+            "document_number": "2026-06172",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06172/competition-announcement-training-of-interpreters-for-individuals-who-are-deaf-or-hard-of-hearing",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06172.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06172.pdf?1774874714",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "DEPARTMENT OF EDUCATION",
+                    "name": "Education Department",
+                    "id": 126,
+                    "url": "https://www.federalregister.gov/agencies/education-department",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/126",
+                    "parent_id": null,
+                    "slug": "education-department"
+                }
+            ],
+            "excerpts": "The Department of Education (ED) announces the opportunity to apply for competitive grants for the Fiscal Year (FY) 2026 under the Training of Interpreters for Individuals Who Are Deaf or Hard of Hearing and Individuals Who Are DeafBlind (Interpreter..."
+        },
+        {
+            "title": "Agency Information Collection Activities: Proposed Collection; Comment Request",
+            "type": "Notice",
+            "abstract": "This notice announces the intention of the Agency for Healthcare Research and Quality (AHRQ) to request that the Office of Management and Budget (OMB) approve the revision of the currently approved information collection project \"Medical Expenditure Panel Survey--Household Component, OMB No. 0935-0118.\" This information collection was previously published in the Federal Register on December 30, 2025, and allowed 60 days for public comment. The purpose of this notice is to allow an additional 30 days for public comment. During the 60-day comment period, AHRQ received three comments. One commenter expressed support for the collection. Another supported inclusion of sleep-related questions and suggested additional items; AHRQ will consider these for future inclusion. A third commenter supported MEPS but raised concerns about removal of questions on sexual orientation and gender identity, birth control counseling, the ESAQ, and the DCS. AHRQ notes that sexual orientation and gender identity questions were removed pursuant to Executive Order 14168. AHRQ continues to propose removal of the birth control counseling question due to space constraints and other priorities. The ESAQ was a one-time, externally funded supplement and will be released as planned. AHRQ also continues to propose removal of the current DCS due to cost, outdated content, and data quality concerns, while considering future updates or alternative modules.",
+            "document_number": "2026-06193",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06193/agency-information-collection-activities-proposed-collection-comment-request",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06193.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06193.pdf?1774874716",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "DEPARTMENT OF HEALTH AND HUMAN SERVICES",
+                    "name": "Health and Human Services Department",
+                    "id": 221,
+                    "url": "https://www.federalregister.gov/agencies/health-and-human-services-department",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/221",
+                    "parent_id": null,
+                    "slug": "health-and-human-services-department"
+                },
+                {
+                    "raw_name": "Agency for Healthcare Research and Quality",
+                    "name": "Agency for Healthcare Research and Quality",
+                    "id": 5,
+                    "url": "https://www.federalregister.gov/agencies/agency-for-healthcare-research-and-quality",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/5",
+                    "parent_id": 221,
+                    "slug": "agency-for-healthcare-research-and-quality"
+                }
+            ],
+            "excerpts": "This notice announces the intention of the Agency for Healthcare Research and Quality (AHRQ) to request that the Office of Management and Budget (OMB) approve the revision of the currently approved information collection project \"Medical Expenditure..."
+        },
+        {
+            "title": "Submission for OMB Review; TANF Financial Report, ACF-196T",
+            "type": "Notice",
+            "abstract": "The Administration for Children and Families (ACF) is requesting a 3-year extension of the Temporary Assistance for Needy Families (TANF) Financial Report, Form ACF-196T (Office of Management and Budget (OMB) #: 0970-0345, expiration date: March 31, 2026. ACF is not proposing updates to the form but is proposing significant updates to streamline and improve the instructions. While the substance of the instructions remains the same, they are easier to read, with review time reduced by an estimated 33 percent.",
+            "document_number": "2026-06179",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06179/submission-for-omb-review-tanf-financial-report-acf-196t",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06179.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06179.pdf?1774874715",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "DEPARTMENT OF HEALTH AND HUMAN SERVICES",
+                    "name": "Health and Human Services Department",
+                    "id": 221,
+                    "url": "https://www.federalregister.gov/agencies/health-and-human-services-department",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/221",
+                    "parent_id": null,
+                    "slug": "health-and-human-services-department"
+                },
+                {
+                    "raw_name": "Administration for Children and Families",
+                    "name": "Children and Families Administration",
+                    "id": 49,
+                    "url": "https://www.federalregister.gov/agencies/children-and-families-administration",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/49",
+                    "parent_id": 221,
+                    "slug": "children-and-families-administration"
+                }
+            ],
+            "excerpts": "The Administration for Children and Families (ACF) is requesting a 3-year extension of the Temporary Assistance for Needy Families (TANF) Financial Report, Form ACF-196T (Office of Management and Budget (OMB) #: 0970-0345, expiration date: March 31,..."
+        },
+        {
+            "title": "Agency Information Collection Activities: Proposed Collection: Public Comment Request; Information Collection Request Title: Black Lung Clinics Program Performance Measures, OMB No. 0915-0292-Revision",
+            "type": "Notice",
+            "abstract": "In compliance with the requirement for opportunity for public comment on proposed data collection projects of the Paperwork Reduction Act of 1995, HRSA announces plans to submit an Information Collection Request (ICR), described below, to the Office of Management and Budget (OMB). Prior to submitting the ICR to OMB, HRSA seeks comments from the public regarding the burden estimate, below, or any other aspect of the ICR.",
+            "document_number": "2026-06188",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06188/agency-information-collection-activities-proposed-collection-public-comment-request-information",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06188.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06188.pdf?1774874716",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "DEPARTMENT OF HEALTH AND HUMAN SERVICES",
+                    "name": "Health and Human Services Department",
+                    "id": 221,
+                    "url": "https://www.federalregister.gov/agencies/health-and-human-services-department",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/221",
+                    "parent_id": null,
+                    "slug": "health-and-human-services-department"
+                },
+                {
+                    "raw_name": "Health Resources and Services Administration",
+                    "name": "Health Resources and Services Administration",
+                    "id": 222,
+                    "url": "https://www.federalregister.gov/agencies/health-resources-and-services-administration",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/222",
+                    "parent_id": 221,
+                    "slug": "health-resources-and-services-administration"
+                }
+            ],
+            "excerpts": "In compliance with the requirement for opportunity for public comment on proposed data collection projects of the Paperwork Reduction Act of 1995, HRSA announces plans to submit an Information Collection Request (ICR), described below, to the Office of..."
+        },
+        {
+            "title": "Center for Scientific Review; Notice of Closed Meetings",
+            "type": "Notice",
+            "abstract": null,
+            "document_number": "2026-06146",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06146/center-for-scientific-review-notice-of-closed-meetings",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06146.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06146.pdf?1774874711",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "DEPARTMENT OF HEALTH AND HUMAN SERVICES",
+                    "name": "Health and Human Services Department",
+                    "id": 221,
+                    "url": "https://www.federalregister.gov/agencies/health-and-human-services-department",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/221",
+                    "parent_id": null,
+                    "slug": "health-and-human-services-department"
+                },
+                {
+                    "raw_name": "National Institutes of Health",
+                    "name": "National Institutes of Health",
+                    "id": 353,
+                    "url": "https://www.federalregister.gov/agencies/national-institutes-of-health",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/353",
+                    "parent_id": 221,
+                    "slug": "national-institutes-of-health"
+                }
+            ],
+            "excerpts": null
+        },
+        {
+            "title": "Competitive Postal Products",
+            "type": "Notice",
+            "abstract": "The Commission is recognizing a recently filed Postal Service document with the Commission concerning time-limited changes in rates of general applicability for Competitive products. This notice informs the public of the filing, invites public comment, and takes other administrative steps.",
+            "document_number": "2026-06162",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06162/competitive-postal-products",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06162.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06162.pdf?1774874713",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "POSTAL REGULATORY COMMISSION",
+                    "name": "Postal Regulatory Commission",
+                    "id": 409,
+                    "url": "https://www.federalregister.gov/agencies/postal-regulatory-commission",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/409",
+                    "parent_id": null,
+                    "slug": "postal-regulatory-commission"
+                }
+            ],
+            "excerpts": "The Commission is recognizing a recently filed Postal Service document with the Commission concerning time-limited changes in rates of general applicability for Competitive products. This notice informs the public of the filing, invites public comment,..."
+        },
+        {
+            "title": "New Postal Products",
+            "type": "Notice",
+            "abstract": "The Commission is noticing a recent Postal Service filing for the Commission's consideration concerning a negotiated service agreement. This notice informs the public of the filing, invites public comment, and takes other administrative steps.",
+            "document_number": "2026-06183",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06183/new-postal-products",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06183.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06183.pdf?1774874715",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "POSTAL REGULATORY COMMISSION",
+                    "name": "Postal Regulatory Commission",
+                    "id": 409,
+                    "url": "https://www.federalregister.gov/agencies/postal-regulatory-commission",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/409",
+                    "parent_id": null,
+                    "slug": "postal-regulatory-commission"
+                }
+            ],
+            "excerpts": "The Commission is noticing a recent Postal Service filing for the Commission's consideration concerning a negotiated service agreement. This notice informs the public of the filing, invites public comment, and takes other administrative steps."
+        },
+        {
+            "title": "Self-Regulatory Organizations; Cboe EDGA Exchange, Inc.; Notice of Filing and Immediate Effectiveness of a Proposed Rule Change To Introduce an Exchange Clock Service",
+            "type": "Notice",
+            "abstract": null,
+            "document_number": "2026-06150",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06150/self-regulatory-organizations-cboe-edga-exchange-inc-notice-of-filing-and-immediate-effectiveness-of",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06150.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06150.pdf?1774874712",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "SECURITIES AND EXCHANGE COMMISSION",
+                    "name": "Securities and Exchange Commission",
+                    "id": 466,
+                    "url": "https://www.federalregister.gov/agencies/securities-and-exchange-commission",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/466",
+                    "parent_id": null,
+                    "slug": "securities-and-exchange-commission"
+                }
+            ],
+            "excerpts": null
+        },
+        {
+            "title": "Self-Regulatory Organizations; NYSE Arca, Inc.; Notice of Filing and Immediate Effectiveness of a Proposed Rule Change To Modify the NYSE Arca Options Fee Schedule Regarding Certain Fees and Rebates Applicable to Non-Customers and Floor Brokers",
+            "type": "Notice",
+            "abstract": null,
+            "document_number": "2026-06155",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06155/self-regulatory-organizations-nyse-arca-inc-notice-of-filing-and-immediate-effectiveness-of-a",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06155.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06155.pdf?1774874713",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "SECURITIES AND EXCHANGE COMMISSION",
+                    "name": "Securities and Exchange Commission",
+                    "id": 466,
+                    "url": "https://www.federalregister.gov/agencies/securities-and-exchange-commission",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/466",
+                    "parent_id": null,
+                    "slug": "securities-and-exchange-commission"
+                }
+            ],
+            "excerpts": null
+        },
+        {
+            "title": "Performance-Based Investment Advisory Fees",
+            "type": "Proposed Rule",
+            "abstract": "The Securities and Exchange Commission (the \"Commission\") intends to issue an order that would adjust for inflation dollar amount thresholds in the rule under the Investment Advisers Act of 1940 that permits investment advisers to charge performance-based fees to \"qualified clients.\" Under that rule, an investment adviser may charge performance-based fees if a \"qualified client\" has a certain minimum net worth or minimum dollar amount of assets under the management of the adviser. The Commission's order would increase, to reflect inflation, the minimum net worth that a \"qualified client\" must have under the rule. The order would also increase, to reflect inflation, the minimum dollar amount of assets under management.",
+            "document_number": "2026-06229",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06229/performance-based-investment-advisory-fees",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06229.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06229.pdf?1774874720",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "SECURITIES AND EXCHANGE COMMISSION",
+                    "name": "Securities and Exchange Commission",
+                    "id": 466,
+                    "url": "https://www.federalregister.gov/agencies/securities-and-exchange-commission",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/466",
+                    "parent_id": null,
+                    "slug": "securities-and-exchange-commission"
+                }
+            ],
+            "excerpts": "The Securities and Exchange Commission (the \"Commission\") intends to issue an order that would adjust for inflation dollar amount thresholds in the rule under the Investment Advisers Act of 1940 that permits investment advisers to charge..."
+        },
+        {
+            "title": "Notice of Receipt of Complaint; Solicitation of Comments Relating to the Public Interest",
+            "type": "Notice",
+            "abstract": "Notice is hereby given that the U.S. International Trade Commission has received a complaint entitled Certain Semiconductor Devices, Products Containing Same, and Components Thereof, DN 3896; the Commission is soliciting comments on any public interest issues raised by the complaint or complainant's filing pursuant to the Commission's Rules of Practice and Procedure.",
+            "document_number": "2026-06143",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06143/notice-of-receipt-of-complaint-solicitation-of-comments-relating-to-the-public-interest",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06143.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06143.pdf?1774874710",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "INTERNATIONAL TRADE COMMISSION",
+                    "name": "International Trade Commission",
+                    "id": 262,
+                    "url": "https://www.federalregister.gov/agencies/international-trade-commission",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/262",
+                    "parent_id": null,
+                    "slug": "international-trade-commission"
+                }
+            ],
+            "excerpts": "Notice is hereby given that the U.S. International Trade Commission has received a complaint entitled Certain Semiconductor Devices, Products Containing Same, and Components Thereof, DN 3896; the Commission is soliciting comments on any public interest..."
+        },
+        {
+            "title": "Agency Information Collection Activities; Alaska Beak Deformity Observations",
+            "type": "Notice",
+            "abstract": "In accordance with the Paperwork Reduction Act (PRA) of 1995, U.S. Geological Survey (USGS) is proposing to renew an information collection as part of the ongoing research in North American birds. Members of the public provide observation reports of birds with deformities from Alaska and other regions.",
+            "document_number": "2026-06142",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06142/agency-information-collection-activities-alaska-beak-deformity-observations",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06142.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06142.pdf?1774624514",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "DEPARTMENT OF THE INTERIOR",
+                    "name": "Interior Department",
+                    "id": 253,
+                    "url": "https://www.federalregister.gov/agencies/interior-department",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/253",
+                    "parent_id": null,
+                    "slug": "interior-department"
+                },
+                {
+                    "raw_name": "Geological Survey",
+                    "name": "Geological Survey",
+                    "id": 212,
+                    "url": "https://www.federalregister.gov/agencies/geological-survey",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/212",
+                    "parent_id": 253,
+                    "slug": "geological-survey"
+                }
+            ],
+            "excerpts": "In accordance with the Paperwork Reduction Act (PRA) of 1995, U.S. Geological Survey (USGS) is proposing to renew an information collection as part of the ongoing research in North American birds. Members of the public provide observation reports of..."
+        },
+        {
+            "title": "30-Day Notice of Proposed Information Collection: Technology Security/Clearance Plans, Screening Records, and Non-Disclosure Agreements Pursuant to 22 CFR 126.18",
+            "type": "Notice",
+            "abstract": "The Department of State has submitted the information collection described below to the Office of Management and Budget (OMB) for approval. In accordance with the Paperwork Reduction Act of 1995 we are requesting comments on this collection from all interested individuals and organizations. The purpose of this Notice is to allow 30 days for public comment.",
+            "document_number": "2026-06212",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06212/30-day-notice-of-proposed-information-collection-technology-securityclearance-plans-screening",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06212.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06212.pdf?1774874718",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "DEPARTMENT OF STATE",
+                    "name": "State Department",
+                    "id": 476,
+                    "url": "https://www.federalregister.gov/agencies/state-department",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/476",
+                    "parent_id": null,
+                    "slug": "state-department"
+                }
+            ],
+            "excerpts": "The Department of State has submitted the information collection described below to the Office of Management and Budget (OMB) for approval. In accordance with the Paperwork Reduction Act of 1995 we are requesting comments on this collection from all..."
+        },
+        {
+            "title": "Information Collection Being Reviewed by the Federal Communications Commission Under Delegated Authority",
+            "type": "Notice",
+            "abstract": "As part of its continuing effort to reduce paperwork burdens, and as required by the Paperwork Reduction Act (PRA), the Federal Communications Commission (FCC or Commission) invites the general public and other Federal agencies to take this opportunity to comment on the following information collections. Comments are requested concerning: whether the proposed collection of information is necessary for the proper performance of the functions of the Commission, including whether the information shall have practical utility; the accuracy of the Commission's burden estimate; ways to enhance the quality, utility, and clarity of the information collected; ways to minimize the burden of the collection of information on the respondents, including the use of automated collection techniques or other forms of information technology; and ways to further reduce the information collection burden on small business concerns with fewer than 25 employees.",
+            "document_number": "2026-06227",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06227/information-collection-being-reviewed-by-the-federal-communications-commission-under-delegated",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06227.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06227.pdf?1774874720",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "FEDERAL COMMUNICATIONS COMMISSION",
+                    "name": "Federal Communications Commission",
+                    "id": 161,
+                    "url": "https://www.federalregister.gov/agencies/federal-communications-commission",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/161",
+                    "parent_id": null,
+                    "slug": "federal-communications-commission"
+                }
+            ],
+            "excerpts": "As part of its continuing effort to reduce paperwork burdens, and as required by the Paperwork Reduction Act (PRA), the Federal Communications Commission (FCC or Commission) invites the general public and other Federal agencies to take this opportunity..."
+        },
+        {
+            "title": "Agency Information Collection Activities: Comment Request; NSF Small Business Innovation Research (SBIR) Program Phase I, NSF Small Business Technology Transfer (STTR) Program Phase I, and NSF SBIR/STTR Fast-Track Pilot Pre-Submission Project Pitch Form",
+            "type": "Notice",
+            "abstract": "The National Science Foundation (NSF) has submitted the following information collection requirement to OMB for review and clearance under the Paperwork Reduction Act of 1995. This is the second notice for public comment; the first was published in the Federal Register, and no comments were received. NSF is forwarding the proposed submission to the Office of Management and Budget (OMB) for clearance simultaneously with the publication of this second notice.",
+            "document_number": "2026-06210",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06210/agency-information-collection-activities-comment-request-nsf-small-business-innovation-research-sbir",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06210.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06210.pdf?1774874718",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "NATIONAL SCIENCE FOUNDATION",
+                    "name": "National Science Foundation",
+                    "id": 366,
+                    "url": "https://www.federalregister.gov/agencies/national-science-foundation",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/366",
+                    "parent_id": null,
+                    "slug": "national-science-foundation"
+                }
+            ],
+            "excerpts": "The National Science Foundation (NSF) has submitted the following information collection requirement to OMB for review and clearance under the Paperwork Reduction Act of 1995. This is the second notice for public comment; the first was published in the..."
+        },
+        {
+            "title": "Notice of Open Meeting",
+            "type": "Notice",
+            "abstract": "In accordance with the requirements of the Federal Advisory Committee Act, the Millennium Challenge Corporation (MCC) Advisory Council was established as a discretionary advisory committee on July 14, 2016. Its charter was most recently renewed for a fourth term on July 2, 2024. The MCC Advisory Council serves MCC solely in an advisory capacity and provides insight regarding innovations in infrastructure, technology, and sustainability; perceived risks and opportunities in MCC partner countries; new financing mechanisms for developing country contexts; and shared value approaches. The MCC Advisory Council provides a platform for systematic engagement with the private sector and other external stakeholders and contributes to MCC's mission--to advance America's economic and strategic interests through results focused foreign assistance.",
+            "document_number": "2026-06160",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06160/notice-of-open-meeting",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06160.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06160.pdf?1774874713",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "Millennium Challenge Corporation",
+                    "name": "Millennium Challenge Corporation",
+                    "id": 287,
+                    "url": "https://www.federalregister.gov/agencies/millennium-challenge-corporation",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/287",
+                    "parent_id": null,
+                    "slug": "millennium-challenge-corporation"
+                }
+            ],
+            "excerpts": "In accordance with the requirements of the Federal Advisory Committee Act, the Millennium Challenge Corporation (MCC) Advisory Council was established as a discretionary advisory committee on July 14, 2016. Its charter was most recently renewed for a..."
+        },
+        {
+            "title": "Notice Debarment; Federal E-Rate Program",
+            "type": "Notice",
+            "abstract": "The Enforcement Bureau (the \"Bureau\") debars Simon Goldbrener from the federal schools and libraries universal service support mechanism (E-Rate program) and all federal universal service support mechanisms for three years.",
+            "document_number": "2026-06206",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06206/notice-debarment-federal-e-rate-program",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06206.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06206.pdf?1774874718",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "FEDERAL COMMUNICATIONS COMMISSION",
+                    "name": "Federal Communications Commission",
+                    "id": 161,
+                    "url": "https://www.federalregister.gov/agencies/federal-communications-commission",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/161",
+                    "parent_id": null,
+                    "slug": "federal-communications-commission"
+                }
+            ],
+            "excerpts": "The Enforcement Bureau (the \"Bureau\") debars Simon Goldbrener from the federal schools and libraries universal service support mechanism (E-Rate program) and all federal universal service support mechanisms for three years."
+        },
+        {
+            "title": "Fiduciary Duties in Selecting Designated Investment Alternatives",
+            "type": "Proposed Rule",
+            "abstract": "This document contains a proposed regulation that clarifies, and provides a safe harbor for, a fiduciary's duty of prudence under the Employee Retirement Income Security Act of 1974 (ERISA) in connection with selecting designated investment alternatives for a participant-directed individual account plan, including asset allocation funds that include alternative assets. This proposal implements section 3(c) of President Trump's Executive Order 14330, Democratizing Access to Alternative Assets for 401(k) Investors.",
+            "document_number": "2026-06178",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06178/fiduciary-duties-in-selecting-designated-investment-alternatives",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06178.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06178.pdf?1774901707",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "DEPARTMENT OF LABOR",
+                    "name": "Labor Department",
+                    "id": 271,
+                    "url": "https://www.federalregister.gov/agencies/labor-department",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/271",
+                    "parent_id": null,
+                    "slug": "labor-department"
+                },
+                {
+                    "raw_name": "Employee Benefits Security Administration",
+                    "name": "Employee Benefits Security Administration",
+                    "id": 131,
+                    "url": "https://www.federalregister.gov/agencies/employee-benefits-security-administration",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/131",
+                    "parent_id": 271,
+                    "slug": "employee-benefits-security-administration"
+                }
+            ],
+            "excerpts": "This document contains a proposed regulation that clarifies, and provides a safe harbor for, a fiduciary's duty of prudence under the Employee Retirement Income Security Act of 1974 (ERISA) in connection with selecting designated investment..."
+        },
+        {
+            "title": "Energy Conservation Program: Energy Conservation Standards for Fluorescent Lamp Ballasts",
+            "type": "Proposed Rule",
+            "abstract": "The Energy Policy and Conservation Act, as amended (\"EPCA\"), prescribes energy conservation standards for various consumer products and certain commercial and industrial equipment, including fluorescent lamp ballasts (\"FLBs\"). EPCA also requires the U.S. Department of Energy (\"DOE\") to periodically review its existing standards to determine whether more-stringent standards would be technologically feasible and economically justified, and would result in significant energy savings. In this notification of proposed determination (\"NOPD\"), DOE has initially determined that amended energy conservation standards for fluorescent lamp ballasts would not be cost- effective, and therefore, DOE has tentatively determined that energy conservation standards for FLBs should not be amended. DOE requests comment on this proposed determination and the associated analyses and results.",
+            "document_number": "2026-06177",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06177/energy-conservation-program-energy-conservation-standards-for-fluorescent-lamp-ballasts",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06177.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06177.pdf?1774874715",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "DEPARTMENT OF ENERGY",
+                    "name": "Energy Department",
+                    "id": 136,
+                    "url": "https://www.federalregister.gov/agencies/energy-department",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/136",
+                    "parent_id": null,
+                    "slug": "energy-department"
+                }
+            ],
+            "excerpts": "The Energy Policy and Conservation Act, as amended (\"EPCA\"), prescribes energy conservation standards for various consumer products and certain commercial and industrial equipment, including fluorescent lamp ballasts (\"FLBs\"). EPCA also requires the..."
+        },
+        {
+            "title": "Self-Regulatory Organizations; Cboe EDGX Exchange, Inc.; Notice of Filing and Immediate Effectiveness of a Proposed Rule Change To Introduce an Exchange Clock Service",
+            "type": "Notice",
+            "abstract": null,
+            "document_number": "2026-06151",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06151/self-regulatory-organizations-cboe-edgx-exchange-inc-notice-of-filing-and-immediate-effectiveness-of",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06151.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06151.pdf?1774874712",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "SECURITIES AND EXCHANGE COMMISSION",
+                    "name": "Securities and Exchange Commission",
+                    "id": 466,
+                    "url": "https://www.federalregister.gov/agencies/securities-and-exchange-commission",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/466",
+                    "parent_id": null,
+                    "slug": "securities-and-exchange-commission"
+                }
+            ],
+            "excerpts": null
+        },
+        {
+            "title": "Commission Information Collection Activities (FERC-725Z) Comment Request; Extension",
+            "type": "Notice",
+            "abstract": "In compliance with the requirements of the Paperwork Reduction Act of 1995, the Federal Energy Regulatory Commission (Commission or FERC) is soliciting public comments on the currently approved information collection, FERC-725Z (Mandatory Reliability Standards: IRO Reliability Standards). There are no changes to the reporting requirements with this information collection. No comments were received on the 60-day notice that ended on March 16, 2026.",
+            "document_number": "2026-06204",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06204/commission-information-collection-activities-ferc-725z-comment-request-extension",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06204.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06204.pdf?1774874717",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "DEPARTMENT OF ENERGY",
+                    "name": "Energy Department",
+                    "id": 136,
+                    "url": "https://www.federalregister.gov/agencies/energy-department",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/136",
+                    "parent_id": null,
+                    "slug": "energy-department"
+                },
+                {
+                    "raw_name": "Federal Energy Regulatory Commission",
+                    "name": "Federal Energy Regulatory Commission",
+                    "id": 167,
+                    "url": "https://www.federalregister.gov/agencies/federal-energy-regulatory-commission",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/167",
+                    "parent_id": 136,
+                    "slug": "federal-energy-regulatory-commission"
+                }
+            ],
+            "excerpts": "In compliance with the requirements of the Paperwork Reduction Act of 1995, the Federal Energy Regulatory Commission (Commission or FERC) is soliciting public comments on the currently approved information collection, FERC-725Z (Mandatory Reliability..."
+        },
+        {
+            "title": "Securities Investor Protection Corporation; Order Approving the Determination of the Board of Directors of the Securities Investor Protection Corporation Not To Adjust for Inflation the Standard Maximum Cash Advance Amount and Notice of the Standard Maximum Cash Advance Amount",
+            "type": "Notice",
+            "abstract": null,
+            "document_number": "2026-06145",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06145/securities-investor-protection-corporation-order-approving-the-determination-of-the-board-of",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06145.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06145.pdf?1774874711",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "SECURITIES AND EXCHANGE COMMISSION",
+                    "name": "Securities and Exchange Commission",
+                    "id": 466,
+                    "url": "https://www.federalregister.gov/agencies/securities-and-exchange-commission",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/466",
+                    "parent_id": null,
+                    "slug": "securities-and-exchange-commission"
+                }
+            ],
+            "excerpts": null
+        },
+        {
+            "title": "Self-Regulatory Organizations; Texas Stock Exchange LLC; Notice of Filing and Immediate Effectiveness of a Proposed Rule Change To Implement a Warrant Performance Incentive Program",
+            "type": "Notice",
+            "abstract": null,
+            "document_number": "2026-06149",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06149/self-regulatory-organizations-texas-stock-exchange-llc-notice-of-filing-and-immediate-effectiveness",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06149.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06149.pdf?1774874711",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "SECURITIES AND EXCHANGE COMMISSION",
+                    "name": "Securities and Exchange Commission",
+                    "id": 466,
+                    "url": "https://www.federalregister.gov/agencies/securities-and-exchange-commission",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/466",
+                    "parent_id": null,
+                    "slug": "securities-and-exchange-commission"
+                }
+            ],
+            "excerpts": null
+        },
+        {
+            "title": "Commission Information Collection Activities (FERC-552, FERC-549E); Consolidated Comment Request; Extension",
+            "type": "Notice",
+            "abstract": "In compliance with the requirements of the Paperwork Reduction Act of 1995, 44 U.S.C. 3506(c)(2)(A), the Federal Energy Regulatory Commission (Commission or FERC) is soliciting public comment on the currently approved information collections, FERC-552, Annual Report of Natural Gas Transactions, and FERC-549E, Price Index Data Providers and Developers. There is no change to the information collection requirements for FERC-552 or FERC-549E. The Commission received one comment on the 60-day notice.",
+            "document_number": "2026-06203",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06203/commission-information-collection-activities-ferc-552-ferc-549e-consolidated-comment-request",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06203.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06203.pdf?1774874717",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "DEPARTMENT OF ENERGY",
+                    "name": "Energy Department",
+                    "id": 136,
+                    "url": "https://www.federalregister.gov/agencies/energy-department",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/136",
+                    "parent_id": null,
+                    "slug": "energy-department"
+                },
+                {
+                    "raw_name": "Federal Energy Regulatory Commission",
+                    "name": "Federal Energy Regulatory Commission",
+                    "id": 167,
+                    "url": "https://www.federalregister.gov/agencies/federal-energy-regulatory-commission",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/167",
+                    "parent_id": 136,
+                    "slug": "federal-energy-regulatory-commission"
+                }
+            ],
+            "excerpts": "In compliance with the requirements of the Paperwork Reduction Act of 1995, 44 U.S.C. 3506(c)(2)(A), the Federal Energy Regulatory Commission (Commission or FERC) is soliciting public comment on the currently approved information collections, FERC-552,..."
+        },
+        {
+            "title": "General Reclamation Requirements",
+            "type": "Rule",
+            "abstract": "The Office of Surface Mining Reclamation and Enforcement (OSM) is confirming the effective date of March 30, 2026, for the direct final rule entitled, \"General Reclamation Requirements,\" which was published in the Federal Register on November 28, 2025. The direct final rule revised the Federal regulations to rescind obsolete language requiring compliance with the regulations when funding reclamation projects with prior balance replacement funds, which are moneys from the United States Treasury's General Fund that replaced State or Tribal share funds that were allocated before October 1, 2007, but were never appropriated by Congress. During the comment period, OSM received comments that required further review and consideration to determine whether the comments warranted a response, or the withdrawal or modification of the final rule. After further review and consideration, OSM determined that these comments were not significant adverse comments and is confirming the effective date.",
+            "document_number": "2026-06196",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06196/general-reclamation-requirements",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06196.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06196.pdf?1774874716",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "DEPARTMENT OF THE INTERIOR",
+                    "name": "Interior Department",
+                    "id": 253,
+                    "url": "https://www.federalregister.gov/agencies/interior-department",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/253",
+                    "parent_id": null,
+                    "slug": "interior-department"
+                },
+                {
+                    "raw_name": "Office of Surface Mining Reclamation and Enforcement",
+                    "name": "Surface Mining Reclamation and Enforcement Office",
+                    "id": 480,
+                    "url": "https://www.federalregister.gov/agencies/surface-mining-reclamation-and-enforcement-office",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/480",
+                    "parent_id": 253,
+                    "slug": "surface-mining-reclamation-and-enforcement-office"
+                }
+            ],
+            "excerpts": "The Office of Surface Mining Reclamation and Enforcement (OSM) is confirming the effective date of March 30, 2026, for the direct final rule entitled, \"General Reclamation Requirements,\" which was published in the Federal Register on November 28, 2025...."
+        },
+        {
+            "title": "Backfilling and Grading",
+            "type": "Rule",
+            "abstract": "The Office of Surface Mining Reclamation and Enforcement (OSM) is confirming the effective date of the direct final rule entitled, \"Backfilling and Grading,\" which was originally published on November 28, 2025. The direct final rule rescinded a regulation that prescribed time and distance performance standards for the completion of rough backfilling and grading for surface mining operations that were suspended by the Secretary of the Interior in 1992 but never removed from the Code of Federal Regulations. During the comment period, OSM received two comments that required further review and consideration to determine whether the comments warranted a response or the withdrawal or modification of the final rule. After further review and consideration, OSM determined that these comments were not significant adverse comments and is confirming the effective date of this rule.",
+            "document_number": "2026-06197",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06197/backfilling-and-grading",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06197.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06197.pdf?1774874716",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "DEPARTMENT OF THE INTERIOR",
+                    "name": "Interior Department",
+                    "id": 253,
+                    "url": "https://www.federalregister.gov/agencies/interior-department",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/253",
+                    "parent_id": null,
+                    "slug": "interior-department"
+                },
+                {
+                    "raw_name": "Office of Surface Mining Reclamation and Enforcement",
+                    "name": "Surface Mining Reclamation and Enforcement Office",
+                    "id": 480,
+                    "url": "https://www.federalregister.gov/agencies/surface-mining-reclamation-and-enforcement-office",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/480",
+                    "parent_id": 253,
+                    "slug": "surface-mining-reclamation-and-enforcement-office"
+                }
+            ],
+            "excerpts": "The Office of Surface Mining Reclamation and Enforcement (OSM) is confirming the effective date of the direct final rule entitled, \"Backfilling and Grading,\" which was originally published on November 28, 2025. The direct final rule rescinded a..."
+        },
+        {
+            "title": "Agency Information Collection Activities: USDA Professional Standards Trainings and Tracker Tool (PSTTT)",
+            "type": "Notice",
+            "abstract": "In accordance with the Paperwork Reduction Act of 1995, this notice invites the general public and other public agencies to comment on this proposed information collection. This collection is an extension, without change, of a currently approved collection for assisting State agencies and school nutrition professionals in searching for trainings, recording, tracking, and managing the required training hours for State and local school district nutrition professionals, in four major areas (nutrition, operations, administration, and communications and marketing), to meet the requirements of the Healthy Hunger Free Kids Act (HHFKA) of 2010 Professional Standards Rule.",
+            "document_number": "2026-06167",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06167/agency-information-collection-activities-usda-professional-standards-trainings-and-tracker-tool",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06167.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06167.pdf?1774874713",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "DEPARTMENT OF AGRICULTURE",
+                    "name": "Agriculture Department",
+                    "id": 12,
+                    "url": "https://www.federalregister.gov/agencies/agriculture-department",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/12",
+                    "parent_id": null,
+                    "slug": "agriculture-department"
+                },
+                {
+                    "raw_name": "Food and Nutrition Service",
+                    "name": "Food and Nutrition Service",
+                    "id": 200,
+                    "url": "https://www.federalregister.gov/agencies/food-and-nutrition-service",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/200",
+                    "parent_id": 12,
+                    "slug": "food-and-nutrition-service"
+                }
+            ],
+            "excerpts": "In accordance with the Paperwork Reduction Act of 1995, this notice invites the general public and other public agencies to comment on this proposed information collection. This collection is an extension, without change, of a currently approved..."
+        },
+        {
+            "title": "30-Day Notice of Proposed Information Collection: Request for Commodity Jurisdiction Determination",
+            "type": "Notice",
+            "abstract": "The Department of State has submitted the information collection described below to the Office of Management and Budget (OMB) for approval. In accordance with the Paperwork Reduction Act of 1995, we are requesting comments on this collection from all interested individuals and organizations. The purpose of this Notice is to allow 30 days for public comment.",
+            "document_number": "2026-06211",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06211/30-day-notice-of-proposed-information-collection-request-for-commodity-jurisdiction-determination",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06211.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06211.pdf?1774874718",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "DEPARTMENT OF STATE",
+                    "name": "State Department",
+                    "id": 476,
+                    "url": "https://www.federalregister.gov/agencies/state-department",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/476",
+                    "parent_id": null,
+                    "slug": "state-department"
+                }
+            ],
+            "excerpts": "The Department of State has submitted the information collection described below to the Office of Management and Budget (OMB) for approval. In accordance with the Paperwork Reduction Act of 1995, we are requesting comments on this collection from all..."
+        },
+        {
+            "title": "Combined Notice of Filings #1",
+            "type": "Notice",
+            "abstract": null,
+            "document_number": "2026-06185",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06185/combined-notice-of-filings-1",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06185.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06185.pdf?1774874715",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "DEPARTMENT OF ENERGY",
+                    "name": "Energy Department",
+                    "id": 136,
+                    "url": "https://www.federalregister.gov/agencies/energy-department",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/136",
+                    "parent_id": null,
+                    "slug": "energy-department"
+                },
+                {
+                    "raw_name": "Federal Energy Regulatory Commission",
+                    "name": "Federal Energy Regulatory Commission",
+                    "id": 167,
+                    "url": "https://www.federalregister.gov/agencies/federal-energy-regulatory-commission",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/167",
+                    "parent_id": 136,
+                    "slug": "federal-energy-regulatory-commission"
+                }
+            ],
+            "excerpts": null
+        },
+        {
+            "title": "Information Collection; Commercial Use of the Woodsy Owl Symbol",
+            "type": "Notice",
+            "abstract": "In accordance with the Paperwork Reduction Act of 1995, the Forest Service (Agency) is seeking comments from all interested individuals and organizations on the renewal of a currently approved information collection, Commercial Use of the Woodsy Owl Symbol.",
+            "document_number": "2026-06166",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06166/information-collection-commercial-use-of-the-woodsy-owl-symbol",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06166.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06166.pdf?1774874713",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "DEPARTMENT OF AGRICULTURE",
+                    "name": "Agriculture Department",
+                    "id": 12,
+                    "url": "https://www.federalregister.gov/agencies/agriculture-department",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/12",
+                    "parent_id": null,
+                    "slug": "agriculture-department"
+                },
+                {
+                    "raw_name": "Forest Service",
+                    "name": "Forest Service",
+                    "id": 209,
+                    "url": "https://www.federalregister.gov/agencies/forest-service",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/209",
+                    "parent_id": 12,
+                    "slug": "forest-service"
+                }
+            ],
+            "excerpts": "In accordance with the Paperwork Reduction Act of 1995, the Forest Service (Agency) is seeking comments from all interested individuals and organizations on the renewal of a currently approved information collection, Commercial Use of the Woodsy Owl..."
+        },
+        {
+            "title": "FirstLight CT Housatonic LLC; Notice of Application To Update Shoreline Management Plan Accepted for Filing, Soliciting Comments, Motions To Intervene, and Protests",
+            "type": "Notice",
+            "abstract": null,
+            "document_number": "2026-06201",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06201/firstlight-ct-housatonic-llc-notice-of-application-to-update-shoreline-management-plan-accepted-for",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06201.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06201.pdf?1774874717",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "DEPARTMENT OF ENERGY",
+                    "name": "Energy Department",
+                    "id": 136,
+                    "url": "https://www.federalregister.gov/agencies/energy-department",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/136",
+                    "parent_id": null,
+                    "slug": "energy-department"
+                },
+                {
+                    "raw_name": "Federal Energy Regulatory Commission",
+                    "name": "Federal Energy Regulatory Commission",
+                    "id": 167,
+                    "url": "https://www.federalregister.gov/agencies/federal-energy-regulatory-commission",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/167",
+                    "parent_id": 136,
+                    "slug": "federal-energy-regulatory-commission"
+                }
+            ],
+            "excerpts": null
+        },
+        {
+            "title": "Notice of Petition for Special Approval of Alternative Standard",
+            "type": "Notice",
+            "abstract": "This document provides the public notice that IS Technology Solutions (IS Tech) petitioned FRA for special approval of an alternative standard concerning single car air brake tests.",
+            "document_number": "2026-06198",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06198/notice-of-petition-for-special-approval-of-alternative-standard",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06198.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06198.pdf?1774874717",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "DEPARTMENT OF TRANSPORTATION",
+                    "name": "Transportation Department",
+                    "id": 492,
+                    "url": "https://www.federalregister.gov/agencies/transportation-department",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/492",
+                    "parent_id": null,
+                    "slug": "transportation-department"
+                },
+                {
+                    "raw_name": "Federal Railroad Administration",
+                    "name": "Federal Railroad Administration",
+                    "id": 185,
+                    "url": "https://www.federalregister.gov/agencies/federal-railroad-administration",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/185",
+                    "parent_id": 492,
+                    "slug": "federal-railroad-administration"
+                }
+            ],
+            "excerpts": "This document provides the public notice that IS Technology Solutions (IS Tech) petitioned FRA for special approval of an alternative standard concerning single car air brake tests."
+        },
+        {
+            "title": "Publication of 2026 Tariff-Rate Quota Quantitative Limits Under the United States-Australia Free Trade Agreement",
+            "type": "Notice",
+            "abstract": "In accordance with the United States-Australia Free Trade Agreement entered into by the United States and the Commonwealth of Australia, the Office of the United States Trade Representative is providing notice of tariff-rate quota quantitative limits of certain tariff subheadings for calendar year 2026.",
+            "document_number": "2026-06207",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06207/publication-of-2026-tariff-rate-quota-quantitative-limits-under-the-united-states-australia-free",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06207.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06207.pdf?1774874718",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "OFFICE OF THE UNITED STATES TRADE REPRESENTATIVE",
+                    "name": "Trade Representative, Office of United States",
+                    "id": 491,
+                    "url": "https://www.federalregister.gov/agencies/trade-representative-office-of-united-states",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/491",
+                    "parent_id": null,
+                    "slug": "trade-representative-office-of-united-states"
+                }
+            ],
+            "excerpts": "In accordance with the United States-Australia Free Trade Agreement entered into by the United States and the Commonwealth of Australia, the Office of the United States Trade Representative is providing notice of tariff-rate quota quantitative limits..."
+        },
+        {
+            "title": "Regulatory Issue Summary: Applicability of Requirements During the Movement of Radioactive Material Within a Temporary Jobsite",
+            "type": "Notice",
+            "abstract": "Applicability of Requirements During the Movement of Radioactive Material Within a Temporary Jobsite",
+            "document_number": "2026-06190",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06190/regulatory-issue-summary-applicability-of-requirements-during-the-movement-of-radioactive-material",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06190.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06190.pdf?1774874716",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "NUCLEAR REGULATORY COMMISSION",
+                    "name": "Nuclear Regulatory Commission",
+                    "id": 383,
+                    "url": "https://www.federalregister.gov/agencies/nuclear-regulatory-commission",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/383",
+                    "parent_id": null,
+                    "slug": "nuclear-regulatory-commission"
+                }
+            ],
+            "excerpts": "Applicability of Requirements During the Movement of Radioactive Material Within a Temporary Jobsite"
+        },
+        {
+            "title": "Notice of Open Public Hearing",
+            "type": "Notice",
+            "abstract": "Notice is hereby given of the following hearing of the U.S.- China Economic and Security Review Commission. The Commission is mandated by Congress to investigate, assess, and report to Congress annually on \"the national security implications of the economic relationship between the United States and the People's Republic of China.\" Pursuant to this mandate, the Commission will hold a public hearing in Washington, DC on April 16, 2026 on \"Pricing the Future: China's Ambitions for Commodities Derivative Markets.\"",
+            "document_number": "2026-06228",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06228/notice-of-open-public-hearing",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06228.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06228.pdf?1774874720",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "U.S.-CHINA ECONOMIC AND SECURITY REVIEW COMMISSION",
+                    "name": "U.S.-China Economic and Security Review Commission",
+                    "id": 505,
+                    "url": "https://www.federalregister.gov/agencies/u-s-china-economic-and-security-review-commission",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/505",
+                    "parent_id": null,
+                    "slug": "u-s-china-economic-and-security-review-commission"
+                }
+            ],
+            "excerpts": "Notice is hereby given of the following hearing of the U.S.- China Economic and Security Review Commission. The Commission is mandated by Congress to investigate, assess, and report to Congress annually on \"the national security implications of the..."
+        },
+        {
+            "title": "Agency Information Collection Activities; Proposed Collection; Comment Request; Extension: Rule 103",
+            "type": "Notice",
+            "abstract": null,
+            "document_number": "2026-06136",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06136/agency-information-collection-activities-proposed-collection-comment-request-extension-rule-103",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06136.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06136.pdf?1774874709",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "SECURITIES AND EXCHANGE COMMISSION",
+                    "name": "Securities and Exchange Commission",
+                    "id": 466,
+                    "url": "https://www.federalregister.gov/agencies/securities-and-exchange-commission",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/466",
+                    "parent_id": null,
+                    "slug": "securities-and-exchange-commission"
+                }
+            ],
+            "excerpts": null
+        },
+        {
+            "title": "Combined Notice of Filings",
+            "type": "Notice",
+            "abstract": null,
+            "document_number": "2026-06186",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06186/combined-notice-of-filings",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06186.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06186.pdf?1774874715",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "DEPARTMENT OF ENERGY",
+                    "name": "Energy Department",
+                    "id": 136,
+                    "url": "https://www.federalregister.gov/agencies/energy-department",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/136",
+                    "parent_id": null,
+                    "slug": "energy-department"
+                },
+                {
+                    "raw_name": "Federal Energy Regulatory Commission",
+                    "name": "Federal Energy Regulatory Commission",
+                    "id": 167,
+                    "url": "https://www.federalregister.gov/agencies/federal-energy-regulatory-commission",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/167",
+                    "parent_id": 136,
+                    "slug": "federal-energy-regulatory-commission"
+                }
+            ],
+            "excerpts": null
+        },
+        {
+            "title": "Sunshine Act Meetings",
+            "type": "Notice",
+            "abstract": "Public Meeting: U.S. Election Assistance Commission Standards Board 2026 Annual Meeting.",
+            "document_number": "2026-06181",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06181/sunshine-act-meetings",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06181.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06181.pdf?1774624515",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "ELECTION ASSISTANCE COMMISSION",
+                    "name": "Election Assistance Commission",
+                    "id": 127,
+                    "url": "https://www.federalregister.gov/agencies/election-assistance-commission",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/127",
+                    "parent_id": null,
+                    "slug": "election-assistance-commission"
+                }
+            ],
+            "excerpts": "Public Meeting: U.S. Election Assistance Commission Standards Board 2026 Annual Meeting."
+        },
+        {
+            "title": "Submission for OMB Review; Comment Request",
+            "type": "Notice",
+            "abstract": "The DoD has submitted to OMB for clearance the following proposal for collection of information under the provisions of the Paperwork Reduction Act.",
+            "document_number": "2026-06221",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06221/submission-for-omb-review-comment-request",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06221.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06221.pdf?1774874719",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "DEPARTMENT OF DEFENSE",
+                    "name": "Defense Department",
+                    "id": 103,
+                    "url": "https://www.federalregister.gov/agencies/defense-department",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/103",
+                    "parent_id": null,
+                    "slug": "defense-department"
+                },
+                {
+                    "raw_name": "Office of the Secretary"
+                }
+            ],
+            "excerpts": "The DoD has submitted to OMB for clearance the following proposal for collection of information under the provisions of the Paperwork Reduction Act."
+        },
+        {
+            "title": "Proposed Collection; Comment Request",
+            "type": "Notice",
+            "abstract": "In compliance with the Paperwork Reduction Act of 1995, the United States (U.S.) Army Claims Service announces a proposed public information collection and seeks public comment on the provisions thereof. Comments are invited on: whether the proposed collection of information is necessary for the proper performance of the functions of the agency, including whether the information shall have practical utility; the accuracy of the agency's estimate of the burden of the proposed information collection; ways to enhance the quality, utility, and clarity of the information to be collected; and ways to minimize the burden of the information collection on respondents, including through the use of automated collection techniques or other forms of information technology.",
+            "document_number": "2026-06216",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06216/proposed-collection-comment-request",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06216.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06216.pdf?1774874719",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "DEPARTMENT OF DEFENSE",
+                    "name": "Defense Department",
+                    "id": 103,
+                    "url": "https://www.federalregister.gov/agencies/defense-department",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/103",
+                    "parent_id": null,
+                    "slug": "defense-department"
+                },
+                {
+                    "raw_name": "Department of the Army",
+                    "name": "Army Department",
+                    "id": 32,
+                    "url": "https://www.federalregister.gov/agencies/army-department",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/32",
+                    "parent_id": 103,
+                    "slug": "army-department"
+                }
+            ],
+            "excerpts": "In compliance with the Paperwork Reduction Act of 1995, the United States (U.S.) Army Claims Service announces a proposed public information collection and seeks public comment on the provisions thereof. Comments are invited on: whether the proposed..."
+        },
+        {
+            "title": "Self-Regulatory Organizations; Cboe EDGX Exchange, Inc.; Notice of Filing and Immediate Effectiveness of a Proposed Rule Change To Introduce an Exchange Clock Service",
+            "type": "Notice",
+            "abstract": null,
+            "document_number": "2026-06148",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06148/self-regulatory-organizations-cboe-edgx-exchange-inc-notice-of-filing-and-immediate-effectiveness-of",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06148.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06148.pdf?1774874711",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "SECURITIES AND EXCHANGE COMMISSION",
+                    "name": "Securities and Exchange Commission",
+                    "id": 466,
+                    "url": "https://www.federalregister.gov/agencies/securities-and-exchange-commission",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/466",
+                    "parent_id": null,
+                    "slug": "securities-and-exchange-commission"
+                }
+            ],
+            "excerpts": null
+        },
+        {
+            "title": "Sunshine Act Meetings; Deletion of Item From March 26, 2026 Open Meeting",
+            "type": "Notice",
+            "abstract": "The Commission will consider a Report and Order to update rules for broadcast radio and television stations to reflect current application processing requirements, clarify and harmonize provisions, and remove references to outdated procedures and legacy filing systems. ------------------------------------------------------------------------",
+            "document_number": "2026-06230",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06230/sunshine-act-meetings-deletion-of-item-from-march-26-2026-open-meeting",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06230.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06230.pdf?1774642512",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "FEDERAL COMMUNICATIONS COMMISSION",
+                    "name": "Federal Communications Commission",
+                    "id": 161,
+                    "url": "https://www.federalregister.gov/agencies/federal-communications-commission",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/161",
+                    "parent_id": null,
+                    "slug": "federal-communications-commission"
+                }
+            ],
+            "excerpts": "The Commission will consider a Report and Order to update rules for broadcast radio and television stations to reflect current application processing requirements, clarify and harmonize provisions, and remove references to outdated procedures and..."
+        },
+        {
+            "title": "Notice of Decision on a Hearing Request Regarding a Proposal To Refuse To Approve a New Drug Application for TRADIPITANT Capsules",
+            "type": "Notice",
+            "abstract": "The Food and Drug Administration (FDA) is announcing the availability of its decision on a request for a hearing regarding the proposal of FDA's Center for Drug Evaluation and Research (CDER) to refuse to approve a new drug application (NDA) 218489, submitted by Vanda Pharmaceuticals, Inc. (Vanda), for TRADIPITANT capsules (85 mg) with the proposed indication for \"the treatment of [symptoms of] or [nausea in] in gastroparesis\" (\"symptoms of gastroparesis\"). The decision is available in the docket identified by the number in brackets in the heading of this document.",
+            "document_number": "2026-06187",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06187/notice-of-decision-on-a-hearing-request-regarding-a-proposal-to-refuse-to-approve-a-new-drug",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06187.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06187.pdf?1774874715",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "DEPARTMENT OF HEALTH AND HUMAN SERVICES",
+                    "name": "Health and Human Services Department",
+                    "id": 221,
+                    "url": "https://www.federalregister.gov/agencies/health-and-human-services-department",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/221",
+                    "parent_id": null,
+                    "slug": "health-and-human-services-department"
+                },
+                {
+                    "raw_name": "Food and Drug Administration",
+                    "name": "Food and Drug Administration",
+                    "id": 199,
+                    "url": "https://www.federalregister.gov/agencies/food-and-drug-administration",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/199",
+                    "parent_id": 221,
+                    "slug": "food-and-drug-administration"
+                }
+            ],
+            "excerpts": "The Food and Drug Administration (FDA) is announcing the availability of its decision on a request for a hearing regarding the proposal of FDA's Center for Drug Evaluation and Research (CDER) to refuse to approve a new drug application (NDA) 218489,..."
+        },
+        {
+            "title": "Self-Regulatory Organizations; Cboe BZX Exchange, Inc.; Notice of Filing and Immediate Effectiveness of a Proposed Rule Change To Amend Rule 11.22 To Introduce the Exchange's Clock Service",
+            "type": "Notice",
+            "abstract": null,
+            "document_number": "2026-06152",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06152/self-regulatory-organizations-cboe-bzx-exchange-inc-notice-of-filing-and-immediate-effectiveness-of",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06152.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06152.pdf?1774874712",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "SECURITIES AND EXCHANGE COMMISSION",
+                    "name": "Securities and Exchange Commission",
+                    "id": 466,
+                    "url": "https://www.federalregister.gov/agencies/securities-and-exchange-commission",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/466",
+                    "parent_id": null,
+                    "slug": "securities-and-exchange-commission"
+                }
+            ],
+            "excerpts": null
+        }
+    ]
+}

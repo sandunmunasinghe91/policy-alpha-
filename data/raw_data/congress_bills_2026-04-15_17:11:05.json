@@ -1,0 +1,1512 @@
+{
+    "bills": [
+        {
+            "congress": 110,
+            "latestAction": {
+                "actionDate": "2007-01-04",
+                "text": "Referred to the House Committee on Education and Labor."
+            },
+            "number": "11",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Entitled the \"English Plus Resolution\".",
+            "type": "HCONRES",
+            "updateDate": "2025-07-21",
+            "updateDateIncludingText": "2025-07-21",
+            "url": "https://api.congress.gov/v3/bill/110/hconres/11?format=json"
+        },
+        {
+            "congress": 110,
+            "latestAction": {
+                "actionDate": "2007-01-05",
+                "text": "Sponsor introductory remarks on measure. (CR E22-23)"
+            },
+            "number": "12",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Requiring the display of the Ten Commandments in the United States Capitol.",
+            "type": "HCONRES",
+            "updateDate": "2024-02-07",
+            "updateDateIncludingText": "2024-02-07",
+            "url": "https://api.congress.gov/v3/bill/110/hconres/12?format=json"
+        },
+        {
+            "congress": 110,
+            "latestAction": {
+                "actionDate": "2007-01-05",
+                "text": "Referred to the House Committee on Foreign Affairs."
+            },
+            "number": "14",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Expressing that Congress has the sole and exclusive power to declare war.",
+            "type": "HCONRES",
+            "updateDate": "2024-02-07",
+            "updateDateIncludingText": "2024-02-07",
+            "url": "https://api.congress.gov/v3/bill/110/hconres/14?format=json"
+        },
+        {
+            "congress": 110,
+            "latestAction": {
+                "actionDate": "2007-01-08",
+                "text": "Received in the Senate and referred to the Committee on Rules and Administration."
+            },
+            "number": "1",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Regarding consent to assemble outside the seat of government.",
+            "type": "HCONRES",
+            "updateDate": "2025-01-14",
+            "updateDateIncludingText": "2025-01-14",
+            "url": "https://api.congress.gov/v3/bill/110/hconres/1?format=json"
+        },
+        {
+            "congress": 110,
+            "latestAction": {
+                "actionDate": "2007-01-10",
+                "text": "Referred to the House Committee on Education and Labor."
+            },
+            "number": "27",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Expressing the sense of the House of Representatives that James Brown, also known as the \"God Father of Soul\", should be recognized for his contributions to American music as one of the greatest and most influential entertainers of the 1950s, 1960s, and 1970s as an American cultural icon.",
+            "type": "HCONRES",
+            "updateDate": "2025-07-21",
+            "updateDateIncludingText": "2025-07-21",
+            "url": "https://api.congress.gov/v3/bill/110/hconres/27?format=json"
+        },
+        {
+            "congress": 110,
+            "latestAction": {
+                "actionDate": "2007-01-11",
+                "text": "Referred to the Subcommittee on Trade."
+            },
+            "number": "22",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Expressing the sense of Congress that the President should provide notice of withdrawal of the United States from the North American Free Trade Agreement (NAFTA).",
+            "type": "HCONRES",
+            "updateDate": "2024-02-07",
+            "updateDateIncludingText": "2024-02-07",
+            "url": "https://api.congress.gov/v3/bill/110/hconres/22?format=json"
+        },
+        {
+            "congress": 110,
+            "latestAction": {
+                "actionDate": "2007-01-18",
+                "text": "Received in the Senate and referred to the Committee on Health, Education, Labor, and Pensions."
+            },
+            "number": "31",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Honoring the Mare Island Original 21ers for their efforts to remedy racial discrimination in employment at Mare Island Naval Shipyard.",
+            "type": "HCONRES",
+            "updateDate": "2025-07-21",
+            "updateDateIncludingText": "2025-07-21",
+            "url": "https://api.congress.gov/v3/bill/110/hconres/31?format=json"
+        },
+        {
+            "congress": 110,
+            "latestAction": {
+                "actionDate": "2007-01-18",
+                "text": "Referred to the House Committee on the Judiciary."
+            },
+            "number": "37",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Expressing the sense of Congress with regard to pardoning Border Patrol agents Ignacio Ramos and Jose Compean.",
+            "type": "HCONRES",
+            "updateDate": "2022-02-08",
+            "updateDateIncludingText": "2022-02-08",
+            "url": "https://api.congress.gov/v3/bill/110/hconres/37?format=json"
+        },
+        {
+            "congress": 110,
+            "latestAction": {
+                "actionDate": "2007-01-23",
+                "text": "Referred to the Subcommittee on Highways and Transit."
+            },
+            "number": "40",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Expressing the sense of Congress that the United States should not engage in the construction of a North American Free Trade Agreement (NAFTA) Superhighway System or enter into a North American Union with Mexico and Canada.",
+            "type": "HCONRES",
+            "updateDate": "2024-02-07",
+            "updateDateIncludingText": "2024-02-07",
+            "url": "https://api.congress.gov/v3/bill/110/hconres/40?format=json"
+        },
+        {
+            "congress": 110,
+            "latestAction": {
+                "actionDate": "2007-01-24",
+                "text": "Message on Senate action sent to the House."
+            },
+            "number": "41",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Providing for a conditional adjournment of the House of Representatives.",
+            "type": "HCONRES",
+            "updateDate": "2020-07-23",
+            "updateDateIncludingText": "2020-07-23",
+            "url": "https://api.congress.gov/v3/bill/110/hconres/41?format=json"
+        },
+        {
+            "congress": 110,
+            "latestAction": {
+                "actionDate": "2007-01-24",
+                "text": "Referred to the Committee on Foreign Affairs, and in addition to the Committee on Armed Services, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned."
+            },
+            "number": "45",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Expressing the sense of Congress on the new strategy in Iraq.",
+            "type": "HCONRES",
+            "updateDate": "2025-06-06",
+            "updateDateIncludingText": "2025-06-06",
+            "url": "https://api.congress.gov/v3/bill/110/hconres/45?format=json"
+        },
+        {
+            "congress": 110,
+            "latestAction": {
+                "actionDate": "2007-01-31",
+                "text": "Received in the Senate and Read twice and referred to the Committee on Veterans' Affairs."
+            },
+            "number": "5",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Expressing support for the designation and goals of \"Hire a Veteran Week\" and encouraging the President to issue a proclamation supporting those goals.",
+            "type": "HCONRES",
+            "updateDate": "2025-06-06",
+            "updateDateIncludingText": "2025-06-06",
+            "url": "https://api.congress.gov/v3/bill/110/hconres/5?format=json"
+        },
+        {
+            "congress": 110,
+            "latestAction": {
+                "actionDate": "2007-02-02",
+                "text": "Referred to the Subcommittee on Crime, Terrorism, and Homeland Security."
+            },
+            "number": "30",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Raising awareness and encouraging prevention of stalking by establishing January 2007 as \"National Stalking Awareness Month\".",
+            "type": "HCONRES",
+            "updateDate": "2025-12-05",
+            "updateDateIncludingText": "2025-12-05",
+            "url": "https://api.congress.gov/v3/bill/110/hconres/30?format=json"
+        },
+        {
+            "congress": 110,
+            "latestAction": {
+                "actionDate": "2007-02-02",
+                "text": "Referred to the Subcommittee on Health."
+            },
+            "number": "51",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Supporting the goals and ideals of National Wear Red Day.",
+            "type": "HCONRES",
+            "updateDate": "2024-02-05",
+            "updateDateIncludingText": "2024-02-05",
+            "url": "https://api.congress.gov/v3/bill/110/hconres/51?format=json"
+        },
+        {
+            "congress": 110,
+            "latestAction": {
+                "actionDate": "2007-02-02",
+                "text": "Referred to the Subcommittee on Health."
+            },
+            "number": "4",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Urging increased Federal funding for juvenile (Type 1) diabetes research.",
+            "type": "HCONRES",
+            "updateDate": "2024-02-05",
+            "updateDateIncludingText": "2024-02-05",
+            "url": "https://api.congress.gov/v3/bill/110/hconres/4?format=json"
+        },
+        {
+            "congress": 110,
+            "latestAction": {
+                "actionDate": "2007-02-05",
+                "text": "Referred to the Subcommittee on International Organizations, Human Rights, and Oversight."
+            },
+            "number": "17",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Expressing the sense of Congress that the people of the United States should grieve for the loss of life that defined the Third Reich and celebrate the continued education efforts for tolerance and justice, reaffirming the commitment of the United States to the fight against intolerance and prejudice in any form, and honoring the legacy of transparent procedure, government accountability, the rule of law, the pursuit of justice, and the struggle for universal freedom and human rights.",
+            "type": "HCONRES",
+            "updateDate": "2025-01-23",
+            "updateDateIncludingText": "2025-01-23",
+            "url": "https://api.congress.gov/v3/bill/110/hconres/17?format=json"
+        },
+        {
+            "congress": 110,
+            "latestAction": {
+                "actionDate": "2007-02-05",
+                "text": "Message on Senate action sent to the House."
+            },
+            "number": "34",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Honoring the life of Percy Lavon Julian, a pioneer in the field of organic chemistry research and development and the first and only African American chemist to be inducted into the National Academy of Sciences.",
+            "type": "HCONRES",
+            "updateDate": "2025-04-07",
+            "updateDateIncludingText": "2025-04-07",
+            "url": "https://api.congress.gov/v3/bill/110/hconres/34?format=json"
+        },
+        {
+            "congress": 110,
+            "latestAction": {
+                "actionDate": "2007-02-06",
+                "text": "Referred to the House Committee on the Judiciary."
+            },
+            "number": "57",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Recognizing the contributions of the New York Public Library's Schomburg Center for Research in Black Culture in educating the people of the United States about the African-American migration experience, and for other purposes.",
+            "type": "HCONRES",
+            "updateDate": "2025-01-02",
+            "updateDateIncludingText": "2025-01-02",
+            "url": "https://api.congress.gov/v3/bill/110/hconres/57?format=json"
+        },
+        {
+            "congress": 110,
+            "latestAction": {
+                "actionDate": "2007-02-07",
+                "text": "Sponsor introductory remarks on measure. (CR H1311)"
+            },
+            "number": "35",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Supporting the goals and ideals of National Black HIV/AIDS Awareness Day.",
+            "type": "HCONRES",
+            "updateDate": "2025-04-21",
+            "updateDateIncludingText": "2025-04-21",
+            "url": "https://api.congress.gov/v3/bill/110/hconres/35?format=json"
+        },
+        {
+            "congress": 110,
+            "latestAction": {
+                "actionDate": "2007-02-12",
+                "text": "Referred to the House Committee on Armed Services."
+            },
+            "number": "64",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Expressing the sense of Congress that no funds should be cut off or reduced for American troops in the field which would result in undermining their safety or their ability to complete their assigned missions.",
+            "type": "HCONRES",
+            "updateDate": "2025-06-06",
+            "updateDateIncludingText": "2025-06-06",
+            "url": "https://api.congress.gov/v3/bill/110/hconres/64?format=json"
+        },
+        {
+            "congress": 110,
+            "latestAction": {
+                "actionDate": "2007-02-16",
+                "text": "Referred to the House Committee on Education and Labor."
+            },
+            "number": "72",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Recognizing and honoring America's labor movement, supporting the designation of a National Labor History Month, and for other purposes.",
+            "type": "HCONRES",
+            "updateDate": "2025-07-21",
+            "updateDateIncludingText": "2025-07-21",
+            "url": "https://api.congress.gov/v3/bill/110/hconres/72?format=json"
+        },
+        {
+            "congress": 110,
+            "latestAction": {
+                "actionDate": "2007-02-27",
+                "text": "Referred to the Subcommittee on Health."
+            },
+            "number": "70",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Supporting the goals and ideals of National Celiac Awareness Month, and for other purposes.",
+            "type": "HCONRES",
+            "updateDate": "2025-01-02",
+            "updateDateIncludingText": "2025-01-02",
+            "url": "https://api.congress.gov/v3/bill/110/hconres/70?format=json"
+        },
+        {
+            "congress": 110,
+            "latestAction": {
+                "actionDate": "2007-02-27",
+                "text": "Referred to the House Committee on Foreign Affairs."
+            },
+            "number": "75",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Expressing the sense of Congress that the global use of child soldiers is unacceptable and that the international community should find remedies end this practice.",
+            "type": "HCONRES",
+            "updateDate": "2025-01-02",
+            "updateDateIncludingText": "2025-01-02",
+            "url": "https://api.congress.gov/v3/bill/110/hconres/75?format=json"
+        },
+        {
+            "congress": 110,
+            "latestAction": {
+                "actionDate": "2007-03-01",
+                "text": "Received in the Senate and referred to the Committee on Health, Education, Labor, and Pensions."
+            },
+            "number": "52",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Supporting the goals and ideals of American Heart Month.",
+            "type": "HCONRES",
+            "updateDate": "2025-04-21",
+            "updateDateIncludingText": "2025-04-21",
+            "url": "https://api.congress.gov/v3/bill/110/hconres/52?format=json"
+        },
+        {
+            "congress": 110,
+            "latestAction": {
+                "actionDate": "2007-03-02",
+                "text": "Message on Senate action sent to the House."
+            },
+            "number": "47",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Supporting the goals and ideals of a National Medal of Honor Day to celebrate and honor the recipients of the Medal of Honor.",
+            "type": "HCONRES",
+            "updateDate": "2025-06-06",
+            "updateDateIncludingText": "2025-06-06",
+            "url": "https://api.congress.gov/v3/bill/110/hconres/47?format=json"
+        },
+        {
+            "congress": 110,
+            "latestAction": {
+                "actionDate": "2007-03-06",
+                "text": "Referred to the House Committee on Oversight and Government Reform."
+            },
+            "number": "82",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Expressing the sense of the Congress that a commemorative postage stamp should be issued in honor of the USS New Jersey and all those who served aboard her.",
+            "type": "HCONRES",
+            "updateDate": "2025-02-04",
+            "updateDateIncludingText": "2025-02-04",
+            "url": "https://api.congress.gov/v3/bill/110/hconres/82?format=json"
+        },
+        {
+            "congress": 110,
+            "latestAction": {
+                "actionDate": "2007-03-07",
+                "text": "Referred to the Subcommittee on Health."
+            },
+            "number": "81",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Expressing the sense of the Congress regarding bone marrow diseases.",
+            "type": "HCONRES",
+            "updateDate": "2025-04-07",
+            "updateDateIncludingText": "2025-04-07",
+            "url": "https://api.congress.gov/v3/bill/110/hconres/81?format=json"
+        },
+        {
+            "congress": 110,
+            "latestAction": {
+                "actionDate": "2007-03-09",
+                "text": "Referred to the Subcommittee on Health."
+            },
+            "number": "85",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Supporting the goals and ideals of National Cystic Fibrosis Awareness Month.",
+            "type": "HCONRES",
+            "updateDate": "2025-12-05",
+            "updateDateIncludingText": "2025-12-05",
+            "url": "https://api.congress.gov/v3/bill/110/hconres/85?format=json"
+        },
+        {
+            "congress": 110,
+            "latestAction": {
+                "actionDate": "2007-03-14",
+                "text": "Referred to the Subcommittee on Health."
+            },
+            "number": "91",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Expressing the need for enhanced public awareness of traumatic brain injury and support for the designation of a National Brain Injury Awareness Month.",
+            "type": "HCONRES",
+            "updateDate": "2025-01-02",
+            "updateDateIncludingText": "2025-01-02",
+            "url": "https://api.congress.gov/v3/bill/110/hconres/91?format=json"
+        },
+        {
+            "congress": 110,
+            "latestAction": {
+                "actionDate": "2007-03-15",
+                "text": "Sponsor introductory remarks on measure. (CR E561-563)"
+            },
+            "number": "24",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Expressing the sense of the Congress that the President should grant a pardon to Marcus Mosiah Garvey to clear his name and affirm his innocence of crimes for which he was unjustly prosecuted and convicted.",
+            "type": "HCONRES",
+            "updateDate": "2022-02-08",
+            "updateDateIncludingText": "2022-02-08",
+            "url": "https://api.congress.gov/v3/bill/110/hconres/24?format=json"
+        },
+        {
+            "congress": 110,
+            "latestAction": {
+                "actionDate": "2007-03-19",
+                "text": "Message on Senate action sent to the House."
+            },
+            "number": "20",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Calling on the Government of the United Kingdom to immediately establish a full, independent, and public judicial inquiry into the murder of Northern Ireland defense attorney Patrick Finucane, as recommended by Judge Peter Cory as part of the Weston Park Agreement, in order to move forward on the Northern Ireland peace process.",
+            "type": "HCONRES",
+            "updateDate": "2025-04-07",
+            "updateDateIncludingText": "2025-04-07",
+            "url": "https://api.congress.gov/v3/bill/110/hconres/20?format=json"
+        },
+        {
+            "congress": 110,
+            "latestAction": {
+                "actionDate": "2007-03-20",
+                "text": "Committee Hearings Held."
+            },
+            "number": "15",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Expressing the sense of Congress that the Government of Iraq should not grant blanket amnesty to persons known to have attacked, killed, or wounded members of the United States Armed Forces in Iraq.",
+            "type": "HCONRES",
+            "updateDate": "2025-04-28",
+            "updateDateIncludingText": "2025-04-28",
+            "url": "https://api.congress.gov/v3/bill/110/hconres/15?format=json"
+        },
+        {
+            "congress": 110,
+            "latestAction": {
+                "actionDate": "2007-03-20",
+                "text": "Committee Hearings Held."
+            },
+            "number": "65",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Disagreeing with the plan announced by the President on January 10, 2007, to increase by more than 20,000 the number of United States combat troops in Iraq, and urging the President instead to consider options and alternatives for achieving success in Iraq.",
+            "type": "HCONRES",
+            "updateDate": "2025-06-06",
+            "updateDateIncludingText": "2025-06-06",
+            "url": "https://api.congress.gov/v3/bill/110/hconres/65?format=json"
+        },
+        {
+            "congress": 110,
+            "latestAction": {
+                "actionDate": "2007-03-21",
+                "text": "Received in the Senate and referred to the Committee on Armed Services."
+            },
+            "number": "42",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Honoring the heroic service and sacrifice of the glider pilots of the United States Army Air Forces during World War II.",
+            "type": "HCONRES",
+            "updateDate": "2025-12-05",
+            "updateDateIncludingText": "2025-12-05",
+            "url": "https://api.congress.gov/v3/bill/110/hconres/42?format=json"
+        },
+        {
+            "congress": 110,
+            "latestAction": {
+                "actionDate": "2007-03-26",
+                "text": "Message on Senate action sent to the House."
+            },
+            "number": "44",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Honoring and praising the National Association for the Advancement of Colored People on the occasion of its 98th anniversary.",
+            "type": "HCONRES",
+            "updateDate": "2025-12-05",
+            "updateDateIncludingText": "2025-12-05",
+            "url": "https://api.congress.gov/v3/bill/110/hconres/44?format=json"
+        },
+        {
+            "congress": 110,
+            "latestAction": {
+                "actionDate": "2007-03-29",
+                "text": "Referred to the Committee on Foreign Affairs, and in addition to the Committee on Armed Services, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned."
+            },
+            "number": "110",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Expressing the sense of Congress that Iraq should vote to approve or disapprove the continued deployment of United States Armed Forces to Iraq and, unless Iraq votes to approve such continued deployment, the President of the United States should commence the phased redeployment of United States Armed Forces from Iraq within 60 days of the Iraqi vote.",
+            "type": "HCONRES",
+            "updateDate": "2025-06-06",
+            "updateDateIncludingText": "2025-06-06",
+            "url": "https://api.congress.gov/v3/bill/110/hconres/110?format=json"
+        },
+        {
+            "congress": 110,
+            "latestAction": {
+                "actionDate": "2007-03-30",
+                "text": "Referred to the Subcommittee on Immigration, Citizenship, Refugees, Border Security, and International Law."
+            },
+            "number": "102",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Supporting the goals and ideals of observing the National Day of Human Trafficking Awareness each year to raise awareness of and opposition to human trafficking.",
+            "type": "HCONRES",
+            "updateDate": "2025-01-02",
+            "updateDateIncludingText": "2025-01-02",
+            "url": "https://api.congress.gov/v3/bill/110/hconres/102?format=json"
+        },
+        {
+            "congress": 110,
+            "latestAction": {
+                "actionDate": "2007-04-03",
+                "text": "Referred to the Subcommittee on Military Personnel."
+            },
+            "number": "90",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Recognizing the dedication and honorable service of members of the Armed Forces who are serving or have served as military nurses.",
+            "type": "HCONRES",
+            "updateDate": "2025-06-06",
+            "updateDateIncludingText": "2025-06-06",
+            "url": "https://api.congress.gov/v3/bill/110/hconres/90?format=json"
+        },
+        {
+            "congress": 110,
+            "latestAction": {
+                "actionDate": "2007-04-03",
+                "text": "Referred to the Subcommittee on Military Personnel."
+            },
+            "number": "92",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Recognizing and commending Dr. Robert Meaders and all of the volunteers and contributors of Operation Helmet for their efforts in sending out 35,000 helmet upgrade kits to members of the United States Armed Forces deployed in Iraq and Afghanistan.",
+            "type": "HCONRES",
+            "updateDate": "2025-06-06",
+            "updateDateIncludingText": "2025-06-06",
+            "url": "https://api.congress.gov/v3/bill/110/hconres/92?format=json"
+        },
+        {
+            "congress": 110,
+            "latestAction": {
+                "actionDate": "2007-04-17",
+                "text": "Referred to the Subcommittee on International Organizations, Human Rights, and Oversight."
+            },
+            "number": "50",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Calling on the Government of Venezuela to uphold the human rights and civil liberties of the people of Venezuela.",
+            "type": "HCONRES",
+            "updateDate": "2025-01-23",
+            "updateDateIncludingText": "2025-01-23",
+            "url": "https://api.congress.gov/v3/bill/110/hconres/50?format=json"
+        },
+        {
+            "congress": 110,
+            "latestAction": {
+                "actionDate": "2007-04-17",
+                "text": "Referred to the Subcommittee on International Organizations, Human Rights, and Oversight."
+            },
+            "number": "55",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Recognizing that the plight of Kashmiri Pandits has been an ongoing concern since 1989 and that their physical, political, and economic security should be safeguarded by the Government of India and the state government of Jammu and Kashmir.",
+            "type": "HCONRES",
+            "updateDate": "2025-12-04",
+            "updateDateIncludingText": "2025-12-04",
+            "url": "https://api.congress.gov/v3/bill/110/hconres/55?format=json"
+        },
+        {
+            "congress": 110,
+            "latestAction": {
+                "actionDate": "2007-04-17",
+                "text": "Referred to the House Committee on Foreign Affairs."
+            },
+            "number": "115",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Urging all sides to the current political crisis in Ukraine to act responsibly and use dialogue to resolve the crisis and ensure a free and transparent democratic system in Ukraine based on the rule of law.",
+            "type": "HCONRES",
+            "updateDate": "2025-01-02",
+            "updateDateIncludingText": "2025-01-02",
+            "url": "https://api.congress.gov/v3/bill/110/hconres/115?format=json"
+        },
+        {
+            "congress": 110,
+            "latestAction": {
+                "actionDate": "2007-04-18",
+                "text": "Received in the Senate and referred to the Committee on Foreign Relations."
+            },
+            "number": "100",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Condemning the recent violent actions of the Government of Zimbabwe against peaceful opposition party activists and members of civil society.",
+            "type": "HCONRES",
+            "updateDate": "2025-12-05",
+            "updateDateIncludingText": "2025-12-05",
+            "url": "https://api.congress.gov/v3/bill/110/hconres/100?format=json"
+        },
+        {
+            "congress": 110,
+            "latestAction": {
+                "actionDate": "2007-04-24",
+                "text": "Referred to the Subcommittee on Health."
+            },
+            "number": "125",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Recognizing the health benefits of eating seafood as part of a balanced diet, and supporting the goals and ideals of National Seafood Month.",
+            "type": "HCONRES",
+            "updateDate": "2025-01-02",
+            "updateDateIncludingText": "2025-01-02",
+            "url": "https://api.congress.gov/v3/bill/110/hconres/125?format=json"
+        },
+        {
+            "congress": 110,
+            "latestAction": {
+                "actionDate": "2007-04-25",
+                "text": "Referred to the House Committee on Foreign Affairs."
+            },
+            "number": "131",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Commemorating the 40th anniversary of the reunification of Jerusalem.",
+            "type": "HCONRES",
+            "updateDate": "2025-01-02",
+            "updateDateIncludingText": "2025-01-02",
+            "url": "https://api.congress.gov/v3/bill/110/hconres/131?format=json"
+        },
+        {
+            "congress": 110,
+            "latestAction": {
+                "actionDate": "2007-04-26",
+                "text": "Sponsor introductory remarks on measure. (CR H4200)"
+            },
+            "number": "10",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Expressing the sense of the Congress that the tax give away since 2001 to the wealthiest 5 percent of Americans should be repealed and those monies instead invested in vital programs to relieve the growing burden on the working poor and to alleviate poverty in America.",
+            "type": "HCONRES",
+            "updateDate": "2024-02-07",
+            "updateDateIncludingText": "2024-02-07",
+            "url": "https://api.congress.gov/v3/bill/110/hconres/10?format=json"
+        },
+        {
+            "congress": 110,
+            "latestAction": {
+                "actionDate": "2007-04-26",
+                "text": "Referred to the Subcommittee on Health."
+            },
+            "number": "130",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Supporting the goals and ideals of Mental Health Month, and for other purposes.",
+            "type": "HCONRES",
+            "updateDate": "2025-01-02",
+            "updateDateIncludingText": "2025-01-02",
+            "url": "https://api.congress.gov/v3/bill/110/hconres/130?format=json"
+        },
+        {
+            "congress": 110,
+            "latestAction": {
+                "actionDate": "2007-04-26",
+                "text": "Referred to the House Committee on Foreign Affairs."
+            },
+            "number": "132",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Recognizing the historical significance of the Mexican holiday of Cinco de Mayo.",
+            "type": "HCONRES",
+            "updateDate": "2025-12-06",
+            "updateDateIncludingText": "2025-12-06",
+            "url": "https://api.congress.gov/v3/bill/110/hconres/132?format=json"
+        },
+        {
+            "congress": 110,
+            "latestAction": {
+                "actionDate": "2007-05-01",
+                "text": "Referred to the House Committee on Oversight and Government Reform."
+            },
+            "number": "135",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Recognizing Pennsylvania hunters for their continued commitment to safety and for setting a new State safety record in 2006.",
+            "type": "HCONRES",
+            "updateDate": "2025-02-04",
+            "updateDateIncludingText": "2025-02-04",
+            "url": "https://api.congress.gov/v3/bill/110/hconres/135?format=json"
+        },
+        {
+            "congress": 110,
+            "latestAction": {
+                "actionDate": "2007-05-02",
+                "text": "Received in the Senate and referred to the Committee on the Judiciary."
+            },
+            "number": "95",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Honoring the career and research accomplishments of Frances E. Allen, the 2006 recipient of the A.M. Turing Award.",
+            "type": "HCONRES",
+            "updateDate": "2025-07-21",
+            "updateDateIncludingText": "2025-07-21",
+            "url": "https://api.congress.gov/v3/bill/110/hconres/95?format=json"
+        },
+        {
+            "congress": 110,
+            "latestAction": {
+                "actionDate": "2007-05-03",
+                "text": "Referred to the House Committee on Oversight and Government Reform."
+            },
+            "number": "141",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Honoring the life of Betty Shabazz.",
+            "type": "HCONRES",
+            "updateDate": "2025-02-04",
+            "updateDateIncludingText": "2025-02-04",
+            "url": "https://api.congress.gov/v3/bill/110/hconres/141?format=json"
+        },
+        {
+            "congress": 110,
+            "latestAction": {
+                "actionDate": "2007-05-08",
+                "text": "Referred to the House Committee on Oversight and Government Reform."
+            },
+            "number": "145",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Recognizing the 125th anniversary of the city of Billings, Montana.",
+            "type": "HCONRES",
+            "updateDate": "2025-02-04",
+            "updateDateIncludingText": "2025-02-04",
+            "url": "https://api.congress.gov/v3/bill/110/hconres/145?format=json"
+        },
+        {
+            "congress": 110,
+            "latestAction": {
+                "actionDate": "2007-05-09",
+                "text": "Received in the Senate and referred to the Committee on the Judiciary."
+            },
+            "number": "105",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Supporting the goals and ideals of a National Suffragists Day to promote awareness of the importance of the women suffragists who worked for the right of women to vote in the United States.",
+            "type": "HCONRES",
+            "updateDate": "2025-07-21",
+            "updateDateIncludingText": "2025-07-21",
+            "url": "https://api.congress.gov/v3/bill/110/hconres/105?format=json"
+        },
+        {
+            "congress": 110,
+            "latestAction": {
+                "actionDate": "2007-05-15",
+                "text": "Message on Senate action sent to the House."
+            },
+            "number": "71",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Commemorating the 85th Anniversary of the founding of the American Hellenic Educational Progressive Association (AHEPA), a leading association for the Nation's 1.3 million American citizens of Greek ancestry, and Philhellenes.",
+            "type": "HCONRES",
+            "updateDate": "2025-07-21",
+            "updateDateIncludingText": "2025-07-21",
+            "url": "https://api.congress.gov/v3/bill/110/hconres/71?format=json"
+        },
+        {
+            "congress": 110,
+            "latestAction": {
+                "actionDate": "2007-05-17",
+                "text": "Message on Senate action sent to the House."
+            },
+            "number": "62",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Supporting the goals and ideals of a National Children and Families Day, in order to encourage adults in the United States to support and listen to children and to help children throughout the Nation achieve their hopes and dreams, and for other purposes.",
+            "type": "HCONRES",
+            "updateDate": "2025-04-21",
+            "updateDateIncludingText": "2025-04-21",
+            "url": "https://api.congress.gov/v3/bill/110/hconres/62?format=json"
+        },
+        {
+            "congress": 110,
+            "latestAction": {
+                "actionDate": "2007-05-17",
+                "text": "Referred to the House Committee on Foreign Affairs."
+            },
+            "number": "150",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Expressing gratitude to the people and Government of the Republic of Georgia for their support and commitment in combating Islamist terrorism worldwide and their specific efforts to bring security and stability in Iraq and Afghanistan.",
+            "type": "HCONRES",
+            "updateDate": "2025-01-02",
+            "updateDateIncludingText": "2025-01-02",
+            "url": "https://api.congress.gov/v3/bill/110/hconres/150?format=json"
+        },
+        {
+            "congress": 110,
+            "latestAction": {
+                "actionDate": "2007-05-17",
+                "text": "Message on Senate action sent to the House."
+            },
+            "number": "121",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Recognizing the benefits and importance of school-based music education, and for other purposes.",
+            "type": "HCONRES",
+            "updateDate": "2025-12-06",
+            "updateDateIncludingText": "2025-12-06",
+            "url": "https://api.congress.gov/v3/bill/110/hconres/121?format=json"
+        },
+        {
+            "congress": 110,
+            "latestAction": {
+                "actionDate": "2007-05-24",
+                "text": "Referred to the House Committee on Financial Services."
+            },
+            "number": "160",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Regarding the endorsement of U.S. citizens' claims for payment by Chinese Government of defaulted Chinese bonds.",
+            "type": "HCONRES",
+            "updateDate": "2025-01-02",
+            "updateDateIncludingText": "2025-01-02",
+            "url": "https://api.congress.gov/v3/bill/110/hconres/160?format=json"
+        },
+        {
+            "congress": 110,
+            "latestAction": {
+                "actionDate": "2007-05-24",
+                "text": "Referred to the House Committee on Oversight and Government Reform."
+            },
+            "number": "161",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Commemorating the 40th Anniversary of Dr. King's Launching of the Poor People's Campaign and Organization of the Poor People's Army.",
+            "type": "HCONRES",
+            "updateDate": "2025-02-04",
+            "updateDateIncludingText": "2025-02-04",
+            "url": "https://api.congress.gov/v3/bill/110/hconres/161?format=json"
+        },
+        {
+            "congress": 110,
+            "latestAction": {
+                "actionDate": "2007-06-15",
+                "text": "Sponsor introductory remarks on measure. (CR E305)"
+            },
+            "number": "101",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Expressing the sense of Congress that the bicentennial of the 1807 Abolition of the Slave Trade Act, which banned the slave trade in the British Empire, allowed for the search and seizure of ships suspected of transporting enslaved people, and provided compensation for the freedom of slaves, should be commemorated.",
+            "type": "HCONRES",
+            "updateDate": "2025-01-02",
+            "updateDateIncludingText": "2025-01-02",
+            "url": "https://api.congress.gov/v3/bill/110/hconres/101?format=json"
+        },
+        {
+            "congress": 110,
+            "latestAction": {
+                "actionDate": "2007-06-15",
+                "text": "Referred to the House Committee on Foreign Affairs."
+            },
+            "number": "170",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Expressing the sense of Congress that the International Olympic Committee should allow Taiwan (Republic of China) to participate in the 2008 Summer Olympics under the national name, flag, and anthem of its own choosing.",
+            "type": "HCONRES",
+            "updateDate": "2025-01-02",
+            "updateDateIncludingText": "2025-01-02",
+            "url": "https://api.congress.gov/v3/bill/110/hconres/170?format=json"
+        },
+        {
+            "congress": 110,
+            "latestAction": {
+                "actionDate": "2007-06-19",
+                "text": "Received in the Senate and referred to the Committee on Foreign Relations."
+            },
+            "number": "80",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Calling on the Government of Uganda and the Lord's Resistance Army (LRA) to recommit to a political solution to the conflict in northern Uganda by engaging in good-faith negotiations, and urging immediate and substantial support for the ongoing peace process from the United States and the international community.",
+            "type": "HCONRES",
+            "updateDate": "2025-04-07",
+            "updateDateIncludingText": "2025-04-07",
+            "url": "https://api.congress.gov/v3/bill/110/hconres/80?format=json"
+        },
+        {
+            "congress": 110,
+            "latestAction": {
+                "actionDate": "2007-06-19",
+                "text": "Received in the Senate and referred to the Committee on Foreign Relations."
+            },
+            "number": "151",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Noting the disturbing pattern of killings of numerous independent journalists in Russia since 2000, and urging Russian President Vladimir Putin to authorize cooperation with outside investigators in solving those murders.",
+            "type": "HCONRES",
+            "updateDate": "2025-04-07",
+            "updateDateIncludingText": "2025-04-07",
+            "url": "https://api.congress.gov/v3/bill/110/hconres/151?format=json"
+        },
+        {
+            "congress": 110,
+            "latestAction": {
+                "actionDate": "2007-06-21",
+                "text": "Received in the Senate and referred to the Committee on Foreign Relations."
+            },
+            "number": "21",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Calling on the United Nations Security Council to charge Iranian leader Mahmoud Ahmadinejad with violating the 1948 Convention on the Prevention and Punishment of the Crime of Genocide and United Nations Charter because of his calls for the destruction of the State of Israel.",
+            "type": "HCONRES",
+            "updateDate": "2025-04-28",
+            "updateDateIncludingText": "2025-04-28",
+            "url": "https://api.congress.gov/v3/bill/110/hconres/21?format=json"
+        },
+        {
+            "congress": 110,
+            "latestAction": {
+                "actionDate": "2007-06-26",
+                "text": "Received in the Senate and referred to the Committee on Agriculture, Nutrition, and Forestry."
+            },
+            "number": "142",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Expressing the sense of the Congress that there should be established a National Pet Week.",
+            "type": "HCONRES",
+            "updateDate": "2025-04-07",
+            "updateDateIncludingText": "2025-04-07",
+            "url": "https://api.congress.gov/v3/bill/110/hconres/142?format=json"
+        },
+        {
+            "congress": 110,
+            "latestAction": {
+                "actionDate": "2007-06-27",
+                "text": "Referred to the Subcommittee on Healthy Families and Communities."
+            },
+            "number": "111",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Expressing the sense of Congress that Lionel Hampton should be honored for his contributions to American music.",
+            "type": "HCONRES",
+            "updateDate": "2025-07-21",
+            "updateDateIncludingText": "2025-07-21",
+            "url": "https://api.congress.gov/v3/bill/110/hconres/111?format=json"
+        },
+        {
+            "congress": 110,
+            "latestAction": {
+                "actionDate": "2007-06-28",
+                "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 244."
+            },
+            "number": "7",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Calling on the League of Arab States and each Member State individually to acknowledge the genocide in the Darfur region of Sudan and to step up their efforts to stop the genocide in Darfur.",
+            "type": "HCONRES",
+            "updateDate": "2025-04-28",
+            "updateDateIncludingText": "2025-04-28",
+            "url": "https://api.congress.gov/v3/bill/110/hconres/7?format=json"
+        },
+        {
+            "congress": 110,
+            "latestAction": {
+                "actionDate": "2007-06-28",
+                "text": "Referred to the Subcommittee on Health."
+            },
+            "number": "180",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Supporting the goals and ideals of African American Bone Marrow Awareness Month.",
+            "type": "HCONRES",
+            "updateDate": "2025-01-02",
+            "updateDateIncludingText": "2025-01-02",
+            "url": "https://api.congress.gov/v3/bill/110/hconres/180?format=json"
+        },
+        {
+            "congress": 110,
+            "latestAction": {
+                "actionDate": "2007-07-09",
+                "text": "Referred to the Subcommittee on Healthy Families and Communities."
+            },
+            "number": "120",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Expressing the sense of Congress that the Federal government and the people of the United States should honor the spirit of volunteerism and personal growth promoted by the Congressional Award Program.",
+            "type": "HCONRES",
+            "updateDate": "2025-07-21",
+            "updateDateIncludingText": "2025-07-21",
+            "url": "https://api.congress.gov/v3/bill/110/hconres/120?format=json"
+        },
+        {
+            "congress": 110,
+            "latestAction": {
+                "actionDate": "2007-07-17",
+                "text": "Star Print ordered on the concurrent resolution."
+            },
+            "number": "152",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Relating to the 40th anniversary of the reunification of the City of Jerusalem.",
+            "type": "HCONRES",
+            "updateDate": "2025-04-07",
+            "updateDateIncludingText": "2025-04-07",
+            "url": "https://api.congress.gov/v3/bill/110/hconres/152?format=json"
+        },
+        {
+            "congress": 110,
+            "latestAction": {
+                "actionDate": "2007-07-17",
+                "text": "Star Print ordered on the concurrent resolution."
+            },
+            "number": "54",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Expressing the support of Congress for the creation of a National Hurricane Museum and Science Center in Southwest Louisiana.",
+            "type": "HCONRES",
+            "updateDate": "2025-04-07",
+            "updateDateIncludingText": "2025-04-07",
+            "url": "https://api.congress.gov/v3/bill/110/hconres/54?format=json"
+        },
+        {
+            "congress": 110,
+            "latestAction": {
+                "actionDate": "2007-07-26",
+                "text": "Message on Senate action sent to the House."
+            },
+            "number": "190",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Authorizing printing of the brochure entitled \"How Our Laws Are Made\", the document-sized, annotated version of the United States Constitution, and the pocket version of the United States Constitution.",
+            "type": "HCONRES",
+            "updateDate": "2025-04-07",
+            "updateDateIncludingText": "2025-04-07",
+            "url": "https://api.congress.gov/v3/bill/110/hconres/190?format=json"
+        },
+        {
+            "congress": 110,
+            "latestAction": {
+                "actionDate": "2007-09-25",
+                "text": "Received in the Senate and referred to the Committee on Banking, Housing, and Urban Affairs."
+            },
+            "number": "140",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Financial Services Diversity Initiative",
+            "type": "HCONRES",
+            "updateDate": "2026-03-23",
+            "updateDateIncludingText": "2026-03-23",
+            "url": "https://api.congress.gov/v3/bill/110/hconres/140?format=json"
+        },
+        {
+            "congress": 110,
+            "latestAction": {
+                "actionDate": "2007-10-03",
+                "text": "Received in the Senate and referred to the Committee on Foreign Relations."
+            },
+            "number": "200",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "A concurrent resolution expressing the sense of Congress regarding the immediate and unconditional release of Daw Aung San Suu Kyi and the severely deteriorating human rights situation in Burma.",
+            "type": "HCONRES",
+            "updateDate": "2025-04-07",
+            "updateDateIncludingText": "2025-04-07",
+            "url": "https://api.congress.gov/v3/bill/110/hconres/200?format=json"
+        },
+        {
+            "congress": 110,
+            "latestAction": {
+                "actionDate": "2007-10-16",
+                "text": "Received in the Senate and referred to the Committee on Agriculture, Nutrition, and Forestry."
+            },
+            "number": "25",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Expressing the sense of Congress that it is the goal of the United States that, not later than January 1, 2025, the agricultural, forestry, and working land of the United States should provide from renewable resources not less than 25 percent of the total energy consumed in the United States and continue to produce safe, abundant, and affordable food, feed, and fiber.",
+            "type": "HCONRES",
+            "updateDate": "2025-12-05",
+            "updateDateIncludingText": "2025-12-05",
+            "url": "https://api.congress.gov/v3/bill/110/hconres/25?format=json"
+        },
+        {
+            "congress": 110,
+            "latestAction": {
+                "actionDate": "2007-10-18",
+                "text": "Message on Senate action sent to the House."
+            },
+            "number": "182",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Recognizing the need to pursue research into the causes, a treatment, and an eventual cure for idiopathic pulmonary fibrosis, supporting the goals and ideals of National Idiopathic Pulmonary Fibrosis Awareness Week, and for other purposes.",
+            "type": "HCONRES",
+            "updateDate": "2025-04-07",
+            "updateDateIncludingText": "2025-04-07",
+            "url": "https://api.congress.gov/v3/bill/110/hconres/182?format=json"
+        },
+        {
+            "congress": 110,
+            "latestAction": {
+                "actionDate": "2007-10-26",
+                "text": "Indefinitely postponed by Senate by Unanimous Consent. (consideration: CR S13493)"
+            },
+            "number": "172",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Honoring the life of each of the 9 fallen City of Charleston firefighters who lost their lives in Charleston, South Carolina, on June 18, 2007.",
+            "type": "HCONRES",
+            "updateDate": "2025-04-07",
+            "updateDateIncludingText": "2025-04-07",
+            "url": "https://api.congress.gov/v3/bill/110/hconres/172?format=json"
+        },
+        {
+            "congress": 110,
+            "latestAction": {
+                "actionDate": "2007-11-06",
+                "text": "Received in the Senate and referred to the Committee on Veterans' Affairs."
+            },
+            "number": "60",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Expressing support for the goals of Veterans Educate Today's Students (VETS) Day, and for other purposes.",
+            "type": "HCONRES",
+            "updateDate": "2025-01-14",
+            "updateDateIncludingText": "2025-01-14",
+            "url": "https://api.congress.gov/v3/bill/110/hconres/60?format=json"
+        },
+        {
+            "congress": 110,
+            "latestAction": {
+                "actionDate": "2007-11-08",
+                "text": "Received in the Senate and referred to the Committee on Armed Services."
+            },
+            "number": "162",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Expressing the sense of Congress that Congress and the President should increase basic pay for members of the Armed Forces.",
+            "type": "HCONRES",
+            "updateDate": "2025-06-06",
+            "updateDateIncludingText": "2025-06-06",
+            "url": "https://api.congress.gov/v3/bill/110/hconres/162?format=json"
+        },
+        {
+            "congress": 110,
+            "latestAction": {
+                "actionDate": "2007-11-14",
+                "text": "Received in the Senate and referred to the Committee on Environment and Public Works."
+            },
+            "number": "122",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Supporting the goal and mission of America Recycles Day.",
+            "type": "HCONRES",
+            "updateDate": "2025-01-14",
+            "updateDateIncludingText": "2025-01-14",
+            "url": "https://api.congress.gov/v3/bill/110/hconres/122?format=json"
+        },
+        {
+            "congress": 110,
+            "latestAction": {
+                "actionDate": "2008-01-22",
+                "text": "Indefinitely postponed by Senate by Unanimous Consent. (consideration: CR S156)"
+            },
+            "number": "155",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Recognizing the historical significance of Juneteenth Independence Day, and expressing the sense of Congress that history should be regarded as a means for understanding the past and more effectively facing the challenges of the future.",
+            "type": "HCONRES",
+            "updateDate": "2025-04-07",
+            "updateDateIncludingText": "2025-04-07",
+            "url": "https://api.congress.gov/v3/bill/110/hconres/155?format=json"
+        },
+        {
+            "congress": 110,
+            "latestAction": {
+                "actionDate": "2008-05-02",
+                "text": "Message on Senate action sent to the House."
+            },
+            "number": "112",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Supporting the goals and ideas of a National Child Care Worthy Wage Day.",
+            "type": "HCONRES",
+            "updateDate": "2026-03-23",
+            "updateDateIncludingText": "2026-03-23",
+            "url": "https://api.congress.gov/v3/bill/110/hconres/112?format=json"
+        },
+        {
+            "congress": 110,
+            "latestAction": {
+                "actionDate": "2008-06-24",
+                "text": "Received in the Senate and referred to the Committee on Energy and Natural Resources."
+            },
+            "number": "2",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Expressing the sense of the Congress that children in the United States should understand and appreciate the contributions of individuals from the territories of the United States and the contributions of such individuals in United States history.",
+            "type": "HCONRES",
+            "updateDate": "2026-03-24",
+            "updateDateIncludingText": "2026-03-24",
+            "url": "https://api.congress.gov/v3/bill/110/hconres/2?format=json"
+        },
+        {
+            "congress": 110,
+            "latestAction": {
+                "actionDate": "2008-06-25",
+                "text": "Message on Senate action sent to the House."
+            },
+            "number": "32",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Honoring the members of the United States Air Force who were killed in the June 25, 1996, terrorist bombing of the Khobar Towers United States military housing compound near Dhahran, Saudi Arabia.",
+            "type": "HCONRES",
+            "updateDate": "2025-06-06",
+            "updateDateIncludingText": "2025-06-06",
+            "url": "https://api.congress.gov/v3/bill/110/hconres/32?format=json"
+        },
+        {
+            "congress": 110,
+            "latestAction": {
+                "actionDate": "2008-10-02",
+                "text": "Referred to the Committee on Rules and Administration."
+            },
+            "number": "61",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Expressing the sense of the Congress that the United States flag flown over the United States Capitol should be lowered to half-mast one day each month in honor of the brave men and women from the United States who have lost their lives in military conflicts.",
+            "type": "HCONRES",
+            "updateDate": "2025-01-14",
+            "updateDateIncludingText": "2025-01-14",
+            "url": "https://api.congress.gov/v3/bill/110/hconres/61?format=json"
+        },
+        {
+            "congress": 111,
+            "latestAction": {
+                "actionDate": "2009-01-08",
+                "text": "Referred to the House Committee on Oversight and Government Reform."
+            },
+            "number": "12",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Expressing the sense of Congress that the United States Postal Service should issue a commemorative postage stamp honoring Sam Phillips and that the Citizens' Stamp Advisory Committee should recommend to the Postmaster General that such a stamp be issued.",
+            "type": "HCONRES",
+            "updateDate": "2025-02-04",
+            "updateDateIncludingText": "2025-02-04",
+            "url": "https://api.congress.gov/v3/bill/111/hconres/12?format=json"
+        },
+        {
+            "congress": 111,
+            "latestAction": {
+                "actionDate": "2009-01-13",
+                "text": "Referred to the House Committee on Foreign Affairs."
+            },
+            "number": "20",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Expressing the sense of Congress that the global use of child soldiers is unacceptable and that the international community should find remedies to end this practice.",
+            "type": "HCONRES",
+            "updateDate": "2025-04-07",
+            "updateDateIncludingText": "2025-04-07",
+            "url": "https://api.congress.gov/v3/bill/111/hconres/20?format=json"
+        },
+        {
+            "congress": 111,
+            "latestAction": {
+                "actionDate": "2009-01-14",
+                "text": "Referred to the Subcommittee on Health."
+            },
+            "number": "10",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Supporting the observance of World Stroke Awareness Day, and for other purposes.",
+            "type": "HCONRES",
+            "updateDate": "2024-02-07",
+            "updateDateIncludingText": "2024-02-07",
+            "url": "https://api.congress.gov/v3/bill/111/hconres/10?format=json"
+        },
+        {
+            "congress": 111,
+            "latestAction": {
+                "actionDate": "2009-01-15",
+                "text": "Referred to the House Committee on Rules."
+            },
+            "number": "22",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Establishing the Joint Select Committee on Reorganization and Reform of Foreign Assistance Agencies and Programs.",
+            "type": "HCONRES",
+            "updateDate": "2025-04-07",
+            "updateDateIncludingText": "2025-04-07",
+            "url": "https://api.congress.gov/v3/bill/111/hconres/22?format=json"
+        },
+        {
+            "congress": 111,
+            "latestAction": {
+                "actionDate": "2009-01-28",
+                "text": "Referred to the House Committee on Natural Resources."
+            },
+            "number": "32",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Expressing the sense of Congress that the 40th anniversary of the oil spill off the coast of Santa Barbara, California, should be remembered as an ecological and economic disaster that triggered major environmental legislation and helped launch the modern environmental movement, and for other purposes.",
+            "type": "HCONRES",
+            "updateDate": "2024-02-07",
+            "updateDateIncludingText": "2024-02-07",
+            "url": "https://api.congress.gov/v3/bill/111/hconres/32?format=json"
+        },
+        {
+            "congress": 111,
+            "latestAction": {
+                "actionDate": "2009-01-28",
+                "text": "Referred to the House Committee on Foreign Affairs."
+            },
+            "number": "30",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Urging the President to authorize the return to the people of the Philippines of two church bells that were taken by the United States Army in 1901 from the town of Balangiga on the island of Samar, Philippines, and are currently displayed at F.E. Warren Air Force Base, Wyoming.",
+            "type": "HCONRES",
+            "updateDate": "2025-01-02",
+            "updateDateIncludingText": "2025-01-02",
+            "url": "https://api.congress.gov/v3/bill/111/hconres/30?format=json"
+        },
+        {
+            "congress": 111,
+            "latestAction": {
+                "actionDate": "2009-02-04",
+                "text": "Referred to the Subcommittee on Insular Affairs, Oceans and Wildlife."
+            },
+            "number": "2",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Expressing the sense of the Congress that the United States Fish and Wildlife Service should incorporate consideration of global warming and sea-level rise into the comprehensive conservation plans for coastal national wildlife refuges, and for other purposes.",
+            "type": "HCONRES",
+            "updateDate": "2025-01-02",
+            "updateDateIncludingText": "2025-01-02",
+            "url": "https://api.congress.gov/v3/bill/111/hconres/2?format=json"
+        },
+        {
+            "congress": 111,
+            "latestAction": {
+                "actionDate": "2009-02-09",
+                "text": "Referred to the Subcommittee on Health."
+            },
+            "number": "40",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Expressing the need for enhanced public awareness of traumatic brain injury and support for the designation of a National Brain Injury Awareness Month.",
+            "type": "HCONRES",
+            "updateDate": "2024-02-05",
+            "updateDateIncludingText": "2024-02-05",
+            "url": "https://api.congress.gov/v3/bill/111/hconres/40?format=json"
+        },
+        {
+            "congress": 111,
+            "latestAction": {
+                "actionDate": "2009-02-12",
+                "text": "Referred to the House Committee on Oversight and Government Reform."
+            },
+            "number": "50",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Honoring and saluting Motown Records of Detroit, Michigan, on its 50th anniversary.",
+            "type": "HCONRES",
+            "updateDate": "2025-12-05",
+            "updateDateIncludingText": "2025-12-05",
+            "url": "https://api.congress.gov/v3/bill/111/hconres/50?format=json"
+        },
+        {
+            "congress": 111,
+            "latestAction": {
+                "actionDate": "2009-02-26",
+                "text": "Referred to the Subcommittee on Health."
+            },
+            "number": "62",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Supporting the goals and ideals of \"National Black HIV/AIDS Awareness Day\".",
+            "type": "HCONRES",
+            "updateDate": "2025-12-05",
+            "updateDateIncludingText": "2025-12-05",
+            "url": "https://api.congress.gov/v3/bill/111/hconres/62?format=json"
+        },
+        {
+            "congress": 111,
+            "latestAction": {
+                "actionDate": "2009-03-12",
+                "text": "Referred to the House Committee on Foreign Affairs."
+            },
+            "number": "72",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Condemning any action of the PRC that could unnecessarily escalate tensions between our two countries, including the actions taken on March 8, 2009, relating to the USNS Impeccable and the subsequent rejection of United States protests to the incident.",
+            "type": "HCONRES",
+            "updateDate": "2024-02-07",
+            "updateDateIncludingText": "2024-02-07",
+            "url": "https://api.congress.gov/v3/bill/111/hconres/72?format=json"
+        },
+        {
+            "congress": 111,
+            "latestAction": {
+                "actionDate": "2009-03-25",
+                "text": "Referred to the House Committee on Oversight and Government Reform."
+            },
+            "number": "82",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Expressing the sense of the Congress that a commemorative postage stamp should be issued honoring James Chaney, Andrew Goodman, and Michael Schwerner.",
+            "type": "HCONRES",
+            "updateDate": "2025-02-04",
+            "updateDateIncludingText": "2025-02-04",
+            "url": "https://api.congress.gov/v3/bill/111/hconres/82?format=json"
+        },
+        {
+            "congress": 111,
+            "latestAction": {
+                "actionDate": "2009-03-30",
+                "text": "Referred to the Subcommittee on Healthy Families and Communities."
+            },
+            "number": "52",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Honoring and remembering the life of Lawrence \"Larry\" King.",
+            "type": "HCONRES",
+            "updateDate": "2025-07-21",
+            "updateDateIncludingText": "2025-07-21",
+            "url": "https://api.congress.gov/v3/bill/111/hconres/52?format=json"
+        },
+        {
+            "congress": 111,
+            "latestAction": {
+                "actionDate": "2009-03-31",
+                "text": "Received in the Senate and referred to the Committee on Health, Education, Labor, and Pensions."
+            },
+            "number": "60",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Supporting the observance of Colorectal Cancer Awareness Month, and for other purposes.",
+            "type": "HCONRES",
+            "updateDate": "2025-12-06",
+            "updateDateIncludingText": "2025-12-06",
+            "url": "https://api.congress.gov/v3/bill/111/hconres/60?format=json"
+        },
+        {
+            "congress": 111,
+            "latestAction": {
+                "actionDate": "2009-09-14",
+                "text": "Referred to the Subcommittee on the Constitution, Civil Rights, and Civil Liberties."
+            },
+            "number": "42",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Recognizing the contributions of the New York Public Library's Schomburg Center for Research in Black Culture in educating the people of the United States about the African-American migration experience, and for other purposes.",
+            "type": "HCONRES",
+            "updateDate": "2021-09-28",
+            "updateDateIncludingText": "2021-09-28",
+            "url": "https://api.congress.gov/v3/bill/111/hconres/42?format=json"
+        }
+    ],
+    "pagination": {
+        "count": 425985,
+        "next": "https://api.congress.gov/v3/bill?offset=100&limit=100&format=json"
+    },
+    "request": {
+        "contentType": "application/json",
+        "format": "json"
+    }
+}

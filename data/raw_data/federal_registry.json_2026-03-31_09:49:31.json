@@ -1,0 +1,547 @@
+{
+    "description": "All Documents",
+    "count": 10000,
+    "total_pages": 50,
+    "next_page_url": "https://www.federalregister.gov/api/v1/documents?format=json&page=2&per_page=9000",
+    "results": [
+        {
+            "title": "Modification of Class E Airspace; Denver International Airport, Denver, CO",
+            "type": "Rule",
+            "abstract": "This action modifies the Class E airspace extending upward from 700 feet above the surface and removes the Class E airspace extending upward from 1,200 feet above the surface at Denver International Airport, Denver, CO. Additionally, this action makes an administrative modification to the airport's Class E airspace legal description. These actions support the safety and management of instrument flight rules (IFR) operations within the airspace described herein.",
+            "document_number": "2026-06214",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06214/modification-of-class-e-airspace-denver-international-airport-denver-co",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06214.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06214.pdf?1774874718",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "DEPARTMENT OF TRANSPORTATION",
+                    "name": "Transportation Department",
+                    "id": 492,
+                    "url": "https://www.federalregister.gov/agencies/transportation-department",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/492",
+                    "parent_id": null,
+                    "slug": "transportation-department"
+                },
+                {
+                    "raw_name": "Federal Aviation Administration",
+                    "name": "Federal Aviation Administration",
+                    "id": 159,
+                    "url": "https://www.federalregister.gov/agencies/federal-aviation-administration",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/159",
+                    "parent_id": 492,
+                    "slug": "federal-aviation-administration"
+                }
+            ],
+            "excerpts": "This action modifies the Class E airspace extending upward from 700 feet above the surface and removes the Class E airspace extending upward from 1,200 feet above the surface at Denver International Airport, Denver, CO. Additionally, this action makes..."
+        },
+        {
+            "title": "Review of the Commission's Rules Governing the 896-901/935-940 MHz Band",
+            "type": "Rule",
+            "abstract": "In this document, the Federal Communications Commission (Commission or FCC) continues its efforts to expand broadband access in the 896-901/935-940 MHz band. This Report and Order now makes broadband available across all ten megahertz of this band. This Report and Order creates three options for 900 MHz licenses: a narrowband license; paired three-megahertz channels, called 3/3 broadband licenses: and paired five-megahertz channels, called 5/5 licenses.",
+            "document_number": "2026-06239",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06239/review-of-the-commissions-rules-governing-the-896-901935-940-mhz-band",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06239.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06239.pdf?1774874720",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "FEDERAL COMMUNICATIONS COMMISSION",
+                    "name": "Federal Communications Commission",
+                    "id": 161,
+                    "url": "https://www.federalregister.gov/agencies/federal-communications-commission",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/161",
+                    "parent_id": null,
+                    "slug": "federal-communications-commission"
+                }
+            ],
+            "excerpts": "In this document, the Federal Communications Commission (Commission or FCC) continues its efforts to expand broadband access in the 896-901/935-940 MHz band. This Report and Order now makes broadband available across all ten megahertz of this band...."
+        },
+        {
+            "title": "Implementing the Freedom of Information Act and Privacy Act",
+            "type": "Proposed Rule",
+            "abstract": "The Office of the National Cyber Director (ONCD) is issuing its first Freedom of Information Act (FOIA) and Privacy Act regulations. These regulations reflect ONCD's process for responding to requests for information and affirm its commitment to provide the fullest possible disclosure of records to the public.",
+            "document_number": "2026-06195",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06195/implementing-the-freedom-of-information-act-and-privacy-act",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06195.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06195.pdf?1774874716",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "Office of the National Cyber Director",
+                    "name": "Office of the National Cyber Director",
+                    "id": 613,
+                    "url": "https://www.federalregister.gov/agencies/office-of-the-national-cyber-director",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/613",
+                    "parent_id": 538,
+                    "slug": "office-of-the-national-cyber-director"
+                }
+            ],
+            "excerpts": "The Office of the National Cyber Director (ONCD) is issuing its first Freedom of Information Act (FOIA) and Privacy Act regulations. These regulations reflect ONCD's process for responding to requests for information and affirm its commitment to..."
+        },
+        {
+            "title": "Submission for OMB Review; Comment Request",
+            "type": "Notice",
+            "abstract": null,
+            "document_number": "2026-06144",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06144/submission-for-omb-review-comment-request",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06144.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06144.pdf?1774874710",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "DEPARTMENT OF AGRICULTURE",
+                    "name": "Agriculture Department",
+                    "id": 12,
+                    "url": "https://www.federalregister.gov/agencies/agriculture-department",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/12",
+                    "parent_id": null,
+                    "slug": "agriculture-department"
+                }
+            ],
+            "excerpts": null
+        },
+        {
+            "title": "Information Collection: Infrastructure Investment and Jobs Act Financial Assistance to Facilities That Purchase and Process Byproducts for Ecosystem Restoration (ALN 10.725) Wood Products Infrastructure Assistance (WPIA)",
+            "type": "Notice",
+            "abstract": "In accordance with the Paperwork Reduction Act of 1995, the Forest Service (Agency) is seeking comments from all interested individuals and organizations on the extension with no revision of a currently approved information collection, Infrastructure Investment and Jobs Act Financial Assistance to Facilities that Purchase and Process Byproducts for Ecosystem Restoration (ALN 10.725) Wood Products Infrastructure Assistance (WPIA).",
+            "document_number": "2026-06139",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06139/information-collection-infrastructure-investment-and-jobs-act-financial-assistance-to-facilities",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06139.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06139.pdf?1774874709",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "DEPARTMENT OF AGRICULTURE",
+                    "name": "Agriculture Department",
+                    "id": 12,
+                    "url": "https://www.federalregister.gov/agencies/agriculture-department",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/12",
+                    "parent_id": null,
+                    "slug": "agriculture-department"
+                },
+                {
+                    "raw_name": "Forest Service",
+                    "name": "Forest Service",
+                    "id": 209,
+                    "url": "https://www.federalregister.gov/agencies/forest-service",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/209",
+                    "parent_id": 12,
+                    "slug": "forest-service"
+                }
+            ],
+            "excerpts": "In accordance with the Paperwork Reduction Act of 1995, the Forest Service (Agency) is seeking comments from all interested individuals and organizations on the extension with no revision of a currently approved information collection, Infrastructure..."
+        },
+        {
+            "title": "Aviastar-TU, 5 b. 7 Leningradsky prospect g. Moskva, 125040, Moscow, Russia; Order Renewing Temporary Denial of Export Privileges",
+            "type": "Notice",
+            "abstract": null,
+            "document_number": "2026-06161",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06161/aviastar-tu-5-b-7-leningradsky-prospect-g-moskva-125040-moscow-russia-order-renewing-temporary",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06161.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06161.pdf?1774874713",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "DEPARTMENT OF COMMERCE",
+                    "name": "Commerce Department",
+                    "id": 54,
+                    "url": "https://www.federalregister.gov/agencies/commerce-department",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/54",
+                    "parent_id": null,
+                    "slug": "commerce-department"
+                },
+                {
+                    "raw_name": "Bureau of Industry and Security",
+                    "name": "Industry and Security Bureau",
+                    "id": 241,
+                    "url": "https://www.federalregister.gov/agencies/industry-and-security-bureau",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/241",
+                    "parent_id": 54,
+                    "slug": "industry-and-security-bureau"
+                }
+            ],
+            "excerpts": null
+        },
+        {
+            "title": "Initiation of Antidumping and Countervailing Duty Administrative Reviews",
+            "type": "Notice",
+            "abstract": "The U.S. Department of Commerce (Commerce) has received requests to conduct administrative reviews of various antidumping duty (AD) and countervailing duty (CVD) orders with February anniversary dates. In accordance with Commerce's regulations, we are initiating those administrative reviews.",
+            "document_number": "2026-06127",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06127/initiation-of-antidumping-and-countervailing-duty-administrative-reviews",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06127.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06127.pdf?1774874708",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "DEPARTMENT OF COMMERCE",
+                    "name": "Commerce Department",
+                    "id": 54,
+                    "url": "https://www.federalregister.gov/agencies/commerce-department",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/54",
+                    "parent_id": null,
+                    "slug": "commerce-department"
+                },
+                {
+                    "raw_name": "International Trade Administration",
+                    "name": "International Trade Administration",
+                    "id": 261,
+                    "url": "https://www.federalregister.gov/agencies/international-trade-administration",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/261",
+                    "parent_id": 54,
+                    "slug": "international-trade-administration"
+                }
+            ],
+            "excerpts": "The U.S. Department of Commerce (Commerce) has received requests to conduct administrative reviews of various antidumping duty (AD) and countervailing duty (CVD) orders with February anniversary dates. In accordance with Commerce's regulations, we are..."
+        },
+        {
+            "title": "Agency Information Collection Activities; Submission to the Office of Management and Budget for Review and Approval; Comment Request; Disability Accommodations Reimbursement Request Form",
+            "type": "Notice",
+            "abstract": "The Corporation for National and Community Service, operating as AmeriCorps, has submitted a public information collection request (ICR) entitled Disability Accommodations Reimbursement Request Form for review and approval in accordance with the Paperwork Reduction Act.",
+            "document_number": "2026-06135",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06135/agency-information-collection-activities-submission-to-the-office-of-management-and-budget-for",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06135.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06135.pdf?1774874708",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "CORPORATION FOR NATIONAL AND COMMUNITY SERVICE",
+                    "name": "Corporation for National and Community Service",
+                    "id": 91,
+                    "url": "https://www.federalregister.gov/agencies/corporation-for-national-and-community-service",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/91",
+                    "parent_id": null,
+                    "slug": "corporation-for-national-and-community-service"
+                }
+            ],
+            "excerpts": "The Corporation for National and Community Service, operating as AmeriCorps, has submitted a public information collection request (ICR) entitled Disability Accommodations Reimbursement Request Form for review and approval in accordance with the..."
+        },
+        {
+            "title": "Agency Information Collection Activities; Submission to the Office of Management and Budget for Review and Approval; Comment Request; Day of Service Application Instructions (MLK & 9/11)",
+            "type": "Notice",
+            "abstract": "The Corporation for National and Community Service, operating as AmeriCorps, has submitted a public information collection request (ICR) entitled Day of Service Application Instructions (MLK & 9/11) for review and approval in accordance with the Paperwork Reduction Act.",
+            "document_number": "2026-06137",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06137/agency-information-collection-activities-submission-to-the-office-of-management-and-budget-for",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06137.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06137.pdf?1774874709",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "CORPORATION FOR NATIONAL AND COMMUNITY SERVICE",
+                    "name": "Corporation for National and Community Service",
+                    "id": 91,
+                    "url": "https://www.federalregister.gov/agencies/corporation-for-national-and-community-service",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/91",
+                    "parent_id": null,
+                    "slug": "corporation-for-national-and-community-service"
+                }
+            ],
+            "excerpts": "The Corporation for National and Community Service, operating as AmeriCorps, has submitted a public information collection request (ICR) entitled Day of Service Application Instructions (MLK & 9/11) for review and approval in accordance with the..."
+        },
+        {
+            "title": "Proposed Collection; Comment Request",
+            "type": "Notice",
+            "abstract": "In compliance with the Paperwork Reduction Act of 1995, the United States (U.S.) Army Installation Management Command, G1 Passport Services Division/DoD Passport and Visa announces a proposed public information collection and seeks public comment on the provisions thereof. Comments are invited on: whether the proposed collection of information is necessary for the proper performance of the functions of the agency, including whether the information shall have practical utility; the accuracy of the agency's estimate of the burden of the proposed information collection; ways to enhance the quality, utility, and clarity of the information to be collected; and ways to minimize the burden of the information collection on respondents, including through the use of automated collection techniques or other forms of information technology.",
+            "document_number": "2026-06220",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06220/proposed-collection-comment-request",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06220.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06220.pdf?1774874719",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "DEPARTMENT OF DEFENSE",
+                    "name": "Defense Department",
+                    "id": 103,
+                    "url": "https://www.federalregister.gov/agencies/defense-department",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/103",
+                    "parent_id": null,
+                    "slug": "defense-department"
+                },
+                {
+                    "raw_name": "Department of the Army",
+                    "name": "Army Department",
+                    "id": 32,
+                    "url": "https://www.federalregister.gov/agencies/army-department",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/32",
+                    "parent_id": 103,
+                    "slug": "army-department"
+                }
+            ],
+            "excerpts": "In compliance with the Paperwork Reduction Act of 1995, the United States (U.S.) Army Installation Management Command, G1 Passport Services Division/DoD Passport and Visa announces a proposed public information collection and seeks public comment on..."
+        },
+        {
+            "title": "Proposed Collection; Comment Request",
+            "type": "Notice",
+            "abstract": "In compliance with the Paperwork Reduction Act of 1995, the United States Military Academy (USMA) announces a proposed public information collection and seeks public comment on the provisions thereof. Comments are invited on: whether the proposed collection of information is necessary for the proper performance of the functions of the agency, including whether the information shall have practical utility; the accuracy of the agency's estimate of the burden of the proposed information collection; ways to enhance the quality, utility, and clarity of the information to be collected; and ways to minimize the burden of the information collection on respondents, including through the use of automated collection techniques or other forms of information technology.",
+            "document_number": "2026-06215",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06215/proposed-collection-comment-request",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06215.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06215.pdf?1774874718",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "DEPARTMENT OF DEFENSE",
+                    "name": "Defense Department",
+                    "id": 103,
+                    "url": "https://www.federalregister.gov/agencies/defense-department",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/103",
+                    "parent_id": null,
+                    "slug": "defense-department"
+                },
+                {
+                    "raw_name": "Department of the Army",
+                    "name": "Army Department",
+                    "id": 32,
+                    "url": "https://www.federalregister.gov/agencies/army-department",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/32",
+                    "parent_id": 103,
+                    "slug": "army-department"
+                }
+            ],
+            "excerpts": "In compliance with the Paperwork Reduction Act of 1995, the United States Military Academy (USMA) announces a proposed public information collection and seeks public comment on the provisions thereof. Comments are invited on: whether the proposed..."
+        },
+        {
+            "title": "Submission for OMB Review; Comment Request",
+            "type": "Notice",
+            "abstract": "The DoD has submitted to OMB for clearance the following proposal for collection of information under the provisions of the Paperwork Reduction Act.",
+            "document_number": "2026-06213",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06213/submission-for-omb-review-comment-request",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06213.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06213.pdf?1774874718",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "DEPARTMENT OF DEFENSE",
+                    "name": "Defense Department",
+                    "id": 103,
+                    "url": "https://www.federalregister.gov/agencies/defense-department",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/103",
+                    "parent_id": null,
+                    "slug": "defense-department"
+                },
+                {
+                    "raw_name": "Office of the Secretary"
+                }
+            ],
+            "excerpts": "The DoD has submitted to OMB for clearance the following proposal for collection of information under the provisions of the Paperwork Reduction Act."
+        },
+        {
+            "title": "Submission for OMB Review; Comment Request",
+            "type": "Notice",
+            "abstract": "The DoD has submitted to OMB for clearance the following proposal for collection of information under the provisions of the Paperwork Reduction Act.",
+            "document_number": "2026-06218",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06218/submission-for-omb-review-comment-request",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06218.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06218.pdf?1774874719",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "DEPARTMENT OF DEFENSE",
+                    "name": "Defense Department",
+                    "id": 103,
+                    "url": "https://www.federalregister.gov/agencies/defense-department",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/103",
+                    "parent_id": null,
+                    "slug": "defense-department"
+                },
+                {
+                    "raw_name": "Office of the Secretary"
+                }
+            ],
+            "excerpts": "The DoD has submitted to OMB for clearance the following proposal for collection of information under the provisions of the Paperwork Reduction Act."
+        },
+        {
+            "title": "Proposed Collection; Comment Request",
+            "type": "Notice",
+            "abstract": "In compliance with the Paperwork Reduction Act of 1995, the WHS announces a proposed public information collection and seeks public comment on the provisions thereof. Comments are invited on: whether the proposed collection of information is necessary for the proper performance of the functions of the agency, including whether the information shall have practical utility; the accuracy of the agency's estimate of the burden of the proposed information collection; ways to enhance the quality, utility, and clarity of the information to be collected; and ways to minimize the burden of the information collection on respondents, including through the use of automated collection techniques or other forms of information technology.",
+            "document_number": "2026-06222",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06222/proposed-collection-comment-request",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06222.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06222.pdf?1774874719",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "DEPARTMENT OF DEFENSE",
+                    "name": "Defense Department",
+                    "id": 103,
+                    "url": "https://www.federalregister.gov/agencies/defense-department",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/103",
+                    "parent_id": null,
+                    "slug": "defense-department"
+                },
+                {
+                    "raw_name": "Office of the Secretary"
+                }
+            ],
+            "excerpts": "In compliance with the Paperwork Reduction Act of 1995, the WHS announces a proposed public information collection and seeks public comment on the provisions thereof. Comments are invited on: whether the proposed collection of information is necessary..."
+        },
+        {
+            "title": "Proposed Collection; Comment Request",
+            "type": "Notice",
+            "abstract": "In compliance with the Paperwork Reduction Act of 1995, the Naval Sea Systems Command announces a proposed public information collection and seeks public comment on the provisions thereof. Comments are invited on: whether the proposed collection of information is necessary for the proper performance of the functions of the agency, including whether the information shall have practical utility; the accuracy of the agency's estimate of the burden of the proposed information collection; ways to enhance the quality, utility, and clarity of the information to be collected; and ways to minimize the burden of the information collection on respondents, including through the use of automated collection techniques or other forms of information technology.",
+            "document_number": "2026-06219",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06219/proposed-collection-comment-request",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06219.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06219.pdf?1774874719",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "DEPARTMENT OF DEFENSE",
+                    "name": "Defense Department",
+                    "id": 103,
+                    "url": "https://www.federalregister.gov/agencies/defense-department",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/103",
+                    "parent_id": null,
+                    "slug": "defense-department"
+                },
+                {
+                    "raw_name": "Department of the Navy",
+                    "name": "Navy Department",
+                    "id": 378,
+                    "url": "https://www.federalregister.gov/agencies/navy-department",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/378",
+                    "parent_id": 103,
+                    "slug": "navy-department"
+                }
+            ],
+            "excerpts": "In compliance with the Paperwork Reduction Act of 1995, the Naval Sea Systems Command announces a proposed public information collection and seeks public comment on the provisions thereof. Comments are invited on: whether the proposed collection of..."
+        },
+        {
+            "title": "Agency Information Collection Activities; Comment Request; FY 2026 Child Care Access Means Parents in School Annual Performance Report Package 84.335A",
+            "type": "Notice",
+            "abstract": "In accordance with the Paperwork Reduction Act (PRA) of 1995, the Department is proposing a reinstatement without change of a previously approved information collection request (ICR).",
+            "document_number": "2026-06175",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06175/agency-information-collection-activities-comment-request-fy-2026-child-care-access-means-parents-in",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06175.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06175.pdf?1774874714",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "DEPARTMENT OF EDUCATION",
+                    "name": "Education Department",
+                    "id": 126,
+                    "url": "https://www.federalregister.gov/agencies/education-department",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/126",
+                    "parent_id": null,
+                    "slug": "education-department"
+                }
+            ],
+            "excerpts": "In accordance with the Paperwork Reduction Act (PRA) of 1995, the Department is proposing a reinstatement without change of a previously approved information collection request (ICR)."
+        },
+        {
+            "title": "Sunshine Act Meetings",
+            "type": "Notice",
+            "abstract": "Public Meeting: U.S. Election Assistance Commission Local Leadership Council 2026 Annual Meeting.",
+            "document_number": "2026-06180",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06180/sunshine-act-meetings",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06180.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06180.pdf?1774624515",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "ELECTION ASSISTANCE COMMISSION",
+                    "name": "Election Assistance Commission",
+                    "id": 127,
+                    "url": "https://www.federalregister.gov/agencies/election-assistance-commission",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/127",
+                    "parent_id": null,
+                    "slug": "election-assistance-commission"
+                }
+            ],
+            "excerpts": "Public Meeting: U.S. Election Assistance Commission Local Leadership Council 2026 Annual Meeting."
+        },
+        {
+            "title": "Delvin Warner; Notice of Pending Jurisdictional Inquiry, and Soliciting Comments, Protests and Motions To Intervene",
+            "type": "Notice",
+            "abstract": null,
+            "document_number": "2026-06199",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06199/delvin-warner-notice-of-pending-jurisdictional-inquiry-and-soliciting-comments-protests-and-motions",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06199.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06199.pdf?1774874717",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "DEPARTMENT OF ENERGY",
+                    "name": "Energy Department",
+                    "id": 136,
+                    "url": "https://www.federalregister.gov/agencies/energy-department",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/136",
+                    "parent_id": null,
+                    "slug": "energy-department"
+                },
+                {
+                    "raw_name": "Federal Energy Regulatory Commission",
+                    "name": "Federal Energy Regulatory Commission",
+                    "id": 167,
+                    "url": "https://www.federalregister.gov/agencies/federal-energy-regulatory-commission",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/167",
+                    "parent_id": 136,
+                    "slug": "federal-energy-regulatory-commission"
+                }
+            ],
+            "excerpts": null
+        },
+        {
+            "title": "City of Aspen; Notice of Availability of Environmental Assessment",
+            "type": "Notice",
+            "abstract": null,
+            "document_number": "2026-06200",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06200/city-of-aspen-notice-of-availability-of-environmental-assessment",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06200.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06200.pdf?1774874717",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "DEPARTMENT OF ENERGY",
+                    "name": "Energy Department",
+                    "id": 136,
+                    "url": "https://www.federalregister.gov/agencies/energy-department",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/136",
+                    "parent_id": null,
+                    "slug": "energy-department"
+                },
+                {
+                    "raw_name": "Federal Energy Regulatory Commission",
+                    "name": "Federal Energy Regulatory Commission",
+                    "id": 167,
+                    "url": "https://www.federalregister.gov/agencies/federal-energy-regulatory-commission",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/167",
+                    "parent_id": 136,
+                    "slug": "federal-energy-regulatory-commission"
+                }
+            ],
+            "excerpts": null
+        },
+        {
+            "title": "Commission Information Collection Activities (FERC-1005); Comment Request; Extension",
+            "type": "Notice",
+            "abstract": "In compliance with the requirements of the Paperwork Reduction Act of 1995, 44 U.S.C. 3506(c)(2)(A), the Federal Energy Regulatory Commission (Commission or FERC) is soliciting public comment on the currently approved information collection, FERC-1005: Credit Related Information Sharing Between RTOs/ISOs. There are no proposed changes to the information sharing requirement, but the Commission is removing a one-time information collection that has been completed.",
+            "document_number": "2026-06202",
+            "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06202/commission-information-collection-activities-ferc-1005-comment-request-extension",
+            "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-31/pdf/2026-06202.pdf",
+            "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06202.pdf?1774874717",
+            "publication_date": "2026-03-31",
+            "agencies": [
+                {
+                    "raw_name": "DEPARTMENT OF ENERGY",
+                    "name": "Energy Department",
+                    "id": 136,
+                    "url": "https://www.federalregister.gov/agencies/energy-department",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/136",
+                    "parent_id": null,
+                    "slug": "energy-department"
+                },
+                {
+                    "raw_name": "Federal Energy Regulatory Commission",
+                    "name": "Federal Energy Regulatory Commission",
+                    "id": 167,
+                    "url": "https://www.federalregister.gov/agencies/federal-energy-regulatory-commission",
+                    "json_url": "https://www.federalregister.gov/api/v1/agencies/167",
+                    "parent_id": 136,
+                    "slug": "federal-energy-regulatory-commission"
+                }
+            ],
+            "excerpts": "In compliance with the requirements of the Paperwork Reduction Act of 1995, 44 U.S.C. 3506(c)(2)(A), the Federal Energy Regulatory Commission (Commission or FERC) is soliciting public comment on the currently approved information collection, FERC-1005:..."
+        }
+    ]
+}
